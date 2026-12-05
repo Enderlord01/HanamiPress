@@ -2037,3 +2037,159 @@ html {
   color: var(--green);
   text-align: center;
 }
+
+/* ===========================
+   CERCA
+   =========================== */
+.search-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: #ffffeb;
+  cursor: pointer;
+  padding: 0.25rem;
+  margin-left: 1.5rem;
+}
+
+.site-header > .search-trigger {
+  justify-self: end;
+}
+
+/* una colonna in piu' per la lente (desktop: header a griglia) */
+@media (min-width: 1101px), (min-width: 769px) and (orientation: landscape) {
+  .site-header {
+    grid-template-columns: auto 1fr auto auto;
+  }
+}
+
+.search-trigger + .cart-trigger {
+  margin-left: 0.5rem;
+}
+
+.ticker-section.is-search-hidden {
+  display: none;
+}
+
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  z-index: 50;
+}
+
+.search-bar--standalone {
+  border-bottom: var(--border);
+}
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+  font-family: Dela Gothic One, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 2rem;
+  font-weight: 100;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pink);
+  background: none;
+  border: none;
+  border-bottom: 2px solid var(--pink);
+  border-radius: 0;
+  padding: 0 0 0.25rem;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.search-input::placeholder {
+  color: var(--pink);
+  opacity: 0.5;
+}
+
+.search-input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-close {
+  background: none;
+  border: none;
+  color: var(--pink);
+  display: flex;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.search-results {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: 70vh;
+  overflow-y: auto;
+  background: var(--cream);
+  border-bottom: var(--border);
+  padding: 0.5rem 1.25rem 1rem;
+}
+
+.search-results[hidden] {
+  display: none;
+}
+
+.search-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  text-decoration: none;
+  color: var(--pink);
+}
+
+.search-item img {
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: cover;
+  flex: none;
+}
+
+.search-item-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.search-item-name {
+  font-family: Dela Gothic One, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 2rem;
+  font-weight: 100;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+
+.search-item-meta,
+.search-empty {
+  font-size: 1rem;
+  color: var(--pink);
+}
+
+.search-empty {
+  padding: 0.75rem 0;
+}
+
+@media (max-width: 768px), (min-width: 600px) and (max-width: 1100px) and (orientation: portrait) {
+  .search-input,
+  .search-item-name {
+    font-size: 1.5rem;
+  }
+  .search-trigger {
+    margin-left: auto;
+  }
+  .search-trigger + .cart-trigger {
+    margin-left: 0;
+  }
+  .site-header-right .search-trigger {
+    margin-left: 0;
+  }
+}
