@@ -2068,21 +2068,17 @@ html {
   margin-left: 0.5rem;
 }
 
-.ticker-section.is-search-hidden {
-  display: none;
-}
-
 .search-bar {
-  position: relative;
+  position: sticky;
+  top: 75px; /* corretto da search.js con l'altezza reale dell'header */
+  box-sizing: border-box;
+  height: 86px; /* stessa altezza del ticker */
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding: 1.25rem;
-  z-index: 50;
-}
-
-.search-bar--standalone {
-  border-bottom: var(--border);
+  padding: 0 1.25rem;
+  background: var(--cream);
+  z-index: 90;
 }
 
 .search-input {
@@ -2096,9 +2092,8 @@ html {
   color: var(--pink);
   background: none;
   border: none;
-  border-bottom: 2px solid var(--pink);
   border-radius: 0;
-  padding: 0 0 0.25rem;
+  padding: 0;
   outline: none;
   -webkit-appearance: none;
   appearance: none;
@@ -2182,6 +2177,9 @@ html {
   .search-input,
   .search-item-name {
     font-size: 1.5rem;
+  }
+  .search-bar {
+    height: 75px;
   }
   .search-trigger {
     margin-left: auto;

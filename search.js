@@ -5,7 +5,7 @@
   var trigger = document.getElementById('search-trigger');
   if (!trigger) return;
 
-  var bar, input, results, hidden, products = null, loading = null;
+  var bar, input, results, products = null, loading = null;
 
   function norm(s) {
     return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -92,16 +92,9 @@
 
   function open() {
     if (!bar) build();
-    var ticker = document.querySelector('.ticker-section');
-    if (ticker) {
-      hidden = ticker;
-      ticker.classList.add('is-search-hidden');
-      ticker.parentNode.insertBefore(bar, ticker);
-    } else {
-      bar.classList.add('search-bar--standalone');
-      var header = document.querySelector('.site-header');
-      header.parentNode.insertBefore(bar, header.nextSibling);
-    }
+    var header = document.querySelector('.site-header');
+    header.parentNode.insertBefore(bar, header.nextSibling);
+    bar.style.top = header.getBoundingClientRect().height + 'px';
     trigger.setAttribute('aria-expanded', 'true');
     load();
     input.focus();
@@ -110,12 +103,15 @@
   function close() {
     if (!bar || !bar.parentNode) return;
     bar.parentNode.removeChild(bar);
-    if (hidden) { hidden.classList.remove('is-search-hidden'); hidden = null; }
-    bar.classList.remove('search-bar--standalone');
     input.value = ''; results.hidden = true; results.innerHTML = '';
     trigger.setAttribute('aria-expanded', 'false');
     trigger.focus();
   }
+
+  window.addEventListener('resize', function () {
+    var header = document.querySelector('.site-header');
+    if (bar && bar.parentNode && header) bar.style.top = header.getBoundingClientRect().height + 'px';
+  });
 
   trigger.addEventListener('click', function () {
     if (bar && bar.parentNode) close(); else open();
