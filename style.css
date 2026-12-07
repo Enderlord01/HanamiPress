@@ -10,11 +10,11 @@
 }
 
 :root {
-  --pink: #ff87ff;
-  --green: #004b4b;
-  --border: 1px solid #ff87ff;
+  --pink: #ff5555;
+  --green: #ff5555;
+  --border: 1px solid #ff5555;
   --salmon: #ff5555;
-  --yellow: #d7d700;
+  --yellow: #ff5555;
   --cream: #ffffeb;
 }
 
@@ -319,7 +319,7 @@ img {
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--green);
+  color: var(--cream);
   background-color: var(--salmon);
   border: none;
   padding: 0.45rem 0.85rem;
