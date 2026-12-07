@@ -2215,3 +2215,11 @@ html {
 .product-card .product-image-wrap {
   border-bottom: 1px dashed var(--pink);
 }
+
+/* Header a 2rem solo se entra: con il font vero logo + menu + icone servono ~1900px */
+@media (min-width: 1900px) {
+  .site-logo,
+  .site-nav a {
+    font-size: 2rem;
+  }
+}
