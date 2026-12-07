@@ -1387,13 +1387,13 @@ img {
 .cookie-banner-btn--outline {
   background: none;
   border: var(--cream);
-  color: var(--pink);
+  color: var(--cream);
 }
 
 .cookie-banner-btn--filled {
-  background-color: var(--pink);
+  background-color: var(--cream);
   border: none;
-  color: var(--cream);
+  color: var(--pink);
 }
 
 .cookie-banner-btn:hover {
