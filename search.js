@@ -22,7 +22,7 @@
         var img = c.querySelector('.img-default');
         return {
           name: q('.product-name'), tag: q('.product-tag'), author: q('.product-author'),
-          price: q('.product-price'), href: a ? a.getAttribute('href') : '#',
+          price: q('.product-price'), href: a ? a.getAttribute('href') : '',
           img: img ? img.getAttribute('src') : ''
         };
       }).filter(function (p) { return p.name; });
@@ -70,11 +70,12 @@
         results.appendChild(none);
       }
       found.forEach(function (p) {
-        var a = document.createElement('a');
+        var a = document.createElement(p.href ? 'a' : 'div');
         a.className = 'search-item';
-        a.href = p.href;
+        if (p.href) a.href = p.href;
         var im = document.createElement('img');
-        im.src = p.img; im.alt = ''; im.loading = 'lazy';
+        if (p.img) { im.src = p.img; } else { im.style.visibility = 'hidden'; }
+        im.alt = ''; im.loading = 'lazy';
         var t = document.createElement('span');
         t.className = 'search-item-name'; t.textContent = p.name;
         var m = document.createElement('span');

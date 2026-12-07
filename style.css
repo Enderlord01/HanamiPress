@@ -2191,3 +2191,27 @@ html {
     margin-left: 0;
   }
 }
+
+/* Numero progressivo del prodotto (#001...), in alto a sinistra sulla foto */
+.product-number {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2;
+  pointer-events: none;
+  font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem; /* come il tag zine/stampa */
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  color: var(--pink);
+  background: var(--cream);
+  border: 1px solid var(--pink);
+  border-radius: 8px;
+  padding: 0.25rem 0.6rem;
+}
+
+/* Prodotti esauriti: solo in catalogo, senza foto ne' pagina, non acquistabili */
+.product-card--soldout .product-image-wrap {
+  border-bottom: var(--border);
+}
