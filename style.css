@@ -2213,5 +2213,5 @@ html {
 
 /* Riga rosa tra foto e titolo, su tutte le card */
 .product-card .product-image-wrap {
-  border-bottom: var(--border);
+  border-bottom: 1px dashed var(--pink);
 }
