@@ -2211,7 +2211,7 @@ html {
   padding: 0.25rem 0.6rem;
 }
 
-/* Prodotti esauriti: solo in catalogo, senza foto ne' pagina, non acquistabili */
-.product-card--soldout .product-image-wrap {
+/* Riga rosa tra foto e titolo, su tutte le card */
+.product-card .product-image-wrap {
   border-bottom: var(--border);
 }
