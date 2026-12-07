@@ -2210,3 +2210,8 @@ html {
   border-radius: 8px;
   padding: 0.25rem 0.6rem;
 }
+
+/* Prodotti esauriti: solo in catalogo, senza foto ne' pagina, non acquistabili */
+.product-card--soldout .product-image-wrap {
+  border-bottom: var(--border);
+}
