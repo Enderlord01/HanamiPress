@@ -530,7 +530,7 @@ img {
 }
 
 .ticker-section--reverse .ticker-track span {
-  color: var(--green);
+  color: var(--cream);
 }
 
 @keyframes scroll-right {
