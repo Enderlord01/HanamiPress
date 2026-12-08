@@ -2246,3 +2246,13 @@ html {
 .map-collapse-body {
   overflow: hidden;
 }
+
+/* Menu hamburger aperto: lente e carrello nascosti (restano nello spazio, il layout non si sposta) */
+.site-header:has(.nav-hamburger.is-open) .search-trigger,
+.site-header:has(.nav-hamburger.is-open) .cart-trigger {
+  visibility: hidden;
+}
+
+body:has(.nav-hamburger.is-open) .search-bar {
+  display: none;
+}
