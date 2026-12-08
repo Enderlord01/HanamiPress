@@ -96,7 +96,7 @@
     text-transform: uppercase;
     color: var(--cream);
     padding: 1rem 1.25rem;
-    border-bottom: var(--border);
+    border-bottom: 1px solid #ffffeb;
   }
 
   .nav-mobile a:last-child {
