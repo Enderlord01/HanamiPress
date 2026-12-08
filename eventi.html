@@ -156,14 +156,18 @@
     <div id="events-list" class="events-list"></div>
   </section>
 
-  <!-- MAPPA -->
-  <div class="products-header">
-    <span>Mappa</span>
-  </div>
-
-  <section class="map-section">
-    <div id="map"></div>
-  </section>
+  <!-- MAPPA (collassabile) -->
+  <details class="map-collapse" id="map-collapse" open>
+    <summary class="products-header map-summary">
+      <span>Mappa</span>
+      <span class="event-toggle" aria-hidden="true"></span>
+    </summary>
+    <div class="map-collapse-body">
+      <section class="map-section">
+        <div id="map"></div>
+      </section>
+    </div>
+  </details>
 
   <!-- WORDMARK -->
   <section class="wordmark-section">
@@ -319,6 +323,34 @@
     });
 
     map.addLayer(markers);
+
+    // Mappa collassabile, con apertura e chiusura morbide
+    (function () {
+      const el = document.getElementById('map-collapse');
+      const body = el.querySelector('.map-collapse-body');
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const opts = { duration: 320, easing: 'cubic-bezier(0.4, 0, 0.2, 1)', fill: 'forwards' };
+      let anim = null;
+      el.querySelector('summary').addEventListener('click', e => {
+        e.preventDefault();
+        if (reduce) { el.open = !el.open; if (el.open) map.invalidateSize(); return; }
+        const from = body.getBoundingClientRect().height;
+        if (anim) anim.cancel();
+        if (!el.open || el.classList.contains('is-closing')) {
+          el.classList.remove('is-closing');
+          el.open = true;
+          const to = body.scrollHeight;
+          anim = body.animate({ height: [(anim ? from : 0) + 'px', to + 'px'] }, opts);
+          const a = anim;
+          a.onfinish = () => { a.cancel(); if (anim === a) anim = null; map.invalidateSize(); };
+        } else {
+          el.classList.add('is-closing');
+          anim = body.animate({ height: [from + 'px', '0px'] }, opts);
+          const a = anim;
+          a.onfinish = () => { el.open = false; el.classList.remove('is-closing'); a.cancel(); if (anim === a) anim = null; };
+        }
+      });
+    })();
 
 
   </script>
