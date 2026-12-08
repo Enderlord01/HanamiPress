@@ -16,6 +16,18 @@
 </head>
 <body>
 
+  <!-- Filtro colori della mappa: nero -> rosa, bianco -> crema -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="map-duotone" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0.333 0.333 0.333 0 0  0.333 0.333 0.333 0 0  0.333 0.333 0.333 0 0  0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="1 1"/>
+        <feFuncG type="table" tableValues="0.529 1"/>
+        <feFuncB type="table" tableValues="1 0.922"/>
+      </feComponentTransfer>
+    </filter>
+  </svg>
+
   <!-- HEADER -->
   <header class="site-header">
     <a href="/index.html" class="site-logo">Hanami Press</a>

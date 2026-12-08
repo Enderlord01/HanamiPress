@@ -708,7 +708,7 @@ img {
 .map-marker {
   width: 28px;
   height: 28px;
-  background-color: #ff87ff;
+  background-color: var(--green);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -716,7 +716,7 @@ img {
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--green);
+  color: var(--pink);
 }
 
 .popup-citta {
@@ -2245,4 +2245,13 @@ html {
 
 .map-collapse-body {
   overflow: hidden;
+}
+
+/* Colori della mappa: le tessere (bianco/nero) diventano crema/rosa */
+.leaflet-tile-pane {
+  filter: url(#map-duotone);
+}
+
+#map {
+  background: var(--cream);
 }
