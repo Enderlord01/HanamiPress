@@ -2224,3 +2224,25 @@ html {
     font-size: 2rem;
   }
 }
+
+/* Mappa collassabile (pagina eventi) */
+.map-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  column-gap: 1.5rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.map-summary::-webkit-details-marker {
+  display: none;
+}
+
+.map-collapse[open]:not(.is-closing) .event-toggle::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.map-collapse-body {
+  overflow: hidden;
+}
