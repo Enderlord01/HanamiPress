@@ -1576,8 +1576,8 @@ img {
 }
 
 .pp-purchase .product-buy:hover {
-  background-color: var(--salmon);
-  color: var(--green);
+  background-color: var(--cream);
+  color: var(--pink);
   outline: 2px solid var(--green);
 }
 
