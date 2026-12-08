@@ -1631,7 +1631,7 @@ img {
 /* Solo con il mouse: su touch il colore resterebbe dopo il tocco */
 @media (hover: hover) {
   .product-card:hover .product-name {
-    color: var(--salmon);
+    color: #004b4b;
   }
 }
 
