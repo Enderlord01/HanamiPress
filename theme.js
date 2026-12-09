@@ -15,8 +15,9 @@
   apply(saved());
 
   document.addEventListener('DOMContentLoaded', function () {
+    var insta = document.querySelector('.footer-instagram');
     var search = document.getElementById('search-trigger');
-    if (!search) return;
+    if (!insta && !search) return;
     var btn = document.createElement('button');
     btn.id = 'theme-trigger';
     btn.className = 'theme-trigger';
@@ -32,6 +33,17 @@
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       apply(next); save(next); label();
     });
-    search.parentNode.insertBefore(btn, search);
+    if (insta) {
+      // nel footer, di fianco all'icona di Instagram
+      btn.classList.add('theme-trigger--footer');
+      var group = document.createElement('div');
+      group.className = 'footer-icons';
+      insta.parentNode.insertBefore(group, insta);
+      group.appendChild(btn);
+      group.appendChild(insta);
+    } else {
+      // pagine senza footer (schede prodotto): resta nell'header
+      search.parentNode.insertBefore(btn, search);
+    }
   });
 })();
