@@ -80,7 +80,7 @@ img {
   font-size: 1.5rem; /* = .product-name: stessa grandezza ovunque */
   font-weight: 100;
   letter-spacing: 0.01em;
-  color: #ffffeb;
+  color: var(--cream);
   justify-self: start; 
   white-space: nowrap;
 }
@@ -101,7 +101,7 @@ img {
   font-weight: 500;
   letter-spacing: 0.01em;
   text-transform: uppercase;
-  color: #ffffeb;
+  color: var(--cream);
   transition: opacity 0.15s;
 }
 
@@ -174,7 +174,7 @@ img {
   font-weight: 100;
   text-transform: uppercase;
   background-color: var(--salmon);
-  color: #ffffeb;
+  color: var(--cream);
 }
 
 .products-section {
@@ -215,7 +215,7 @@ img {
   width: 100%;
   padding-top: 100%;
   overflow: hidden;
-  background-color: #ffffeb;
+  background-color: var(--cream);
 }
 
 .product-image-wrap .img-default,
@@ -442,7 +442,7 @@ img {
   padding: 1.25rem;
   height: auto;
   border-top: none;
-  background-color: #ffffeb;
+  background-color: var(--cream);
 }
 
 .footer-left {
@@ -522,7 +522,7 @@ img {
 /* Secondo ticker: direzione opposta, sfondo giallo e testo verde */
 .ticker-section--reverse {
   background-color: var(--yellow);
-  border-bottom: 1px solid #ffffeb; 
+  border-bottom: 1px solid var(--cream); 
 }
 
 .ticker-section--reverse .ticker-track {
@@ -552,7 +552,7 @@ img {
   border-bottom: var(--border);
   overflow: hidden;
   container-type: inline-size;
-  background-color: #ffffeb;
+  background-color: var(--cream);
 }
 
 .wordmark-text {
@@ -573,7 +573,7 @@ img {
 
 .newsletter-section {
   border-bottom: var(--border);
-  background-color: #ffffeb;
+  background-color: var(--cream);
 }
 
 .newsletter-header {
@@ -751,7 +751,7 @@ img {
   justify-content: center;
   background: none;
   border: none;
-  color: #ffffeb;
+  color: var(--cream);
   cursor: pointer;
   padding: 0.25rem;
   margin-left: 1.5rem;
@@ -766,7 +766,7 @@ img {
   top: -6px;
   right: -8px;
   background-color: var(--salmon);
-  color: #ffffeb;
+  color: var(--cream);
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.65rem;
   font-weight: 700;
@@ -809,7 +809,7 @@ img {
   height: 100%;
   width: 400px;
   max-width: 90vw;
-  background-color: #ffffeb;
+  background-color: var(--cream);
   border-left: var(--border);
   z-index: 9999;
   display: flex;
@@ -919,7 +919,7 @@ img {
   align-items: center;
   justify-content: center;
   background-color: var(--salmon);
-  color: #ffffeb;
+  color: var(--cream);
   border: none;
   border-radius: 4px;
   cursor: pointer;
@@ -981,7 +981,7 @@ img {
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.85rem;
   color: var(--green);
-  background-color: #ffffeb;
+  background-color: var(--cream);
   border: 1px solid var(--green);
   padding: 0.5rem;
   border-radius: 4px;
@@ -1014,7 +1014,7 @@ img {
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #ffffeb;
+  color: var(--cream);
   background-color: var(--salmon);
   border: none;
   padding: 0.85rem;
@@ -1416,7 +1416,7 @@ img {
   grid-template-columns: 1fr 1fr;
   align-items: start;
   /* Sfondo crema (anche dietro le foto) + linea rosa tra le due colonne, a tutta altezza anche se la scheda e' piu' bassa */
-  background: linear-gradient(to right, #ffffeb 50%, var(--pink) 50% calc(50% + 1px), #ffffeb calc(50% + 1px));
+  background: linear-gradient(to right, var(--cream) 50%, var(--pink) 50% calc(50% + 1px), var(--cream) calc(50% + 1px));
 }
 
 /* ---------- GALLERIA (desktop: colonna che scorre) ---------- */
@@ -1424,7 +1424,7 @@ img {
 .pp-gallery {
   grid-column: 1;
   grid-row: 1;
-  background-color: #ffffeb; /* sfondo dietro le foto (se hanno parti trasparenti) */
+  background-color: var(--cream); /* sfondo dietro le foto (se hanno parti trasparenti) */
 }
 
 .pp-gallery-track {
@@ -1683,7 +1683,7 @@ img {
 
 .pp-variants input:checked + span {
   background-color: var(--green);
-  color: #ffffeb;
+  color: var(--cream);
 }
 
 .pp-variants input:focus-visible + span {
@@ -1757,7 +1757,7 @@ img {
   text-transform: uppercase;
   cursor: pointer;
   list-style: none;
-  background-color: #ffffeb;
+  background-color: var(--cream);
   color: var(--pink);
   transition: background-color 0.3s, color 0.3s;
 }
@@ -1815,7 +1815,7 @@ img {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   padding: 1.5rem 1.25rem 2rem;
-  color: #ffffeb;
+  color: var(--cream);
   font-family: Dela Gothic One, "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 1rem;
   text-transform: uppercase;
@@ -1837,7 +1837,7 @@ img {
 }
 
 .event-details a {
-  color: #ffffeb;
+  color: var(--cream);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -2048,7 +2048,7 @@ html {
   justify-content: center;
   background: none;
   border: none;
-  color: #ffffeb;
+  color: var(--cream);
   cursor: pointer;
   padding: 0.25rem;
   margin-left: 1.5rem;
@@ -2061,7 +2061,7 @@ html {
 /* una colonna in piu' per la lente (desktop: header a griglia) */
 @media (min-width: 1101px), (min-width: 769px) and (orientation: landscape) {
   .site-header {
-    grid-template-columns: auto 1fr auto auto;
+    grid-template-columns: auto 1fr auto auto auto;
   }
 }
 
@@ -2255,4 +2255,44 @@ html {
 
 body:has(.nav-hamburger.is-open) .search-bar {
   display: none;
+}
+
+/* ===========================
+   TEMA SCURO: il crema diventa grigio al 90% (nero 90%)
+   =========================== */
+:root[data-theme="dark"] {
+  --cream: #1a1a1a;
+}
+
+.theme-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: var(--cream);
+  cursor: pointer;
+  padding: 0.25rem;
+  margin-left: 1.5rem;
+}
+
+.site-header > .theme-trigger {
+  justify-self: end;
+}
+
+.theme-trigger + .search-trigger {
+  margin-left: 0.5rem;
+}
+
+@media (max-width: 768px), (min-width: 600px) and (max-width: 1100px) and (orientation: portrait) {
+  .theme-trigger {
+    margin-left: auto;
+  }
+  .theme-trigger + .search-trigger {
+    margin-left: 0;
+  }
+}
+
+.site-header:has(.nav-hamburger.is-open) .theme-trigger {
+  visibility: hidden;
 }
