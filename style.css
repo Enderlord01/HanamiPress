@@ -2262,6 +2262,11 @@ body:has(.nav-hamburger.is-open) .search-bar {
    =========================== */
 :root[data-theme="dark"] {
   --cream: #1a1a1a;
+  --pink: #ff87ff;
+  --green: #ff87ff;
+  --salmon: #ff87ff;
+  --yellow: #ff87ff;
+  --border: 1px solid #ff87ff;
 }
 
 .theme-trigger {
