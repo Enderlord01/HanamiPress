@@ -15,8 +15,10 @@
   apply(saved());
 
   document.addEventListener('DOMContentLoaded', function () {
-    var search = document.getElementById('search-trigger');
-    if (!search) return;
+    // Il tasto c'e' solo nel footer della home; le altre pagine usano la scelta salvata
+    var path = location.pathname.replace(/index\.html$/, '');
+    var insta = document.querySelector('.footer-instagram');
+    if (path !== '/' || !insta) return;
     var btn = document.createElement('button');
     btn.id = 'theme-trigger';
     btn.className = 'theme-trigger';
@@ -32,6 +34,11 @@
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       apply(next); save(next); label();
     });
-    search.parentNode.insertBefore(btn, search);
+    btn.classList.add('theme-trigger--footer');
+    var group = document.createElement('div');
+    group.className = 'footer-icons';
+    insta.parentNode.insertBefore(group, insta);
+    group.appendChild(btn);
+    group.appendChild(insta);
   });
 })();

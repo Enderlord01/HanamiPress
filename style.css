@@ -2296,3 +2296,20 @@ body:has(.nav-hamburger.is-open) .search-bar {
 .site-header:has(.nav-hamburger.is-open) .theme-trigger {
   visibility: hidden;
 }
+
+/* Tasto tema nel footer, accanto a Instagram */
+.footer-icons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.theme-trigger--footer {
+  color: var(--pink);
+  margin-left: 0;
+  padding: 0;
+}
+
+.theme-trigger--footer svg {
+  display: block;
+}
