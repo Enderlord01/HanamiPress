@@ -1,18 +1,42 @@
-/* Tema: crema (default) oppure scuro (grigio al 90%). La scelta resta salvata.
+/* Tema: automatico in base all'ora (scuro 20:00-07:00); la scelta a mano vale fino al prossimo cambio.
    Questo file e' caricato nell'<head>, cosi' il tema giusto c'e' prima che la pagina compaia. */
 (function () {
   'use strict';
   var KEY = 'hanami-tema';
+  var DARK_FROM = 20;  // scuro dalle 20:00...
+  var DARK_UNTIL = 7;  // ...alle 07:00 (ora del dispositivo)
   var root = document.documentElement;
 
-  function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
-  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+
+  // "fascia" corrente: giorno o notte, con la data di inizio (cosi' cambia a ogni passaggio)
+  function period() {
+    var d = new Date(), h = d.getHours();
+    var night = h >= DARK_FROM || h < DARK_UNTIL;
+    if (night && h < DARK_UNTIL) d.setDate(d.getDate() - 1); // dopo mezzanotte: la notte e' iniziata ieri
+    var day = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+    return { night: night, id: day + (night ? 'n' : 'd') };
+  }
+
+  // Tema attuale: se hai scelto a mano nella fascia in corso vale la scelta,
+  // altrimenti e' automatico in base all'ora.
+  function current() {
+    var p = period(), v = (get() || '').split('|');
+    if (v.length === 2 && v[1] === p.id) return v[0];
+    return p.night ? 'dark' : 'light';
+  }
 
   function apply(t) {
     if (t === 'dark') root.setAttribute('data-theme', 'dark');
     else root.removeAttribute('data-theme');
   }
-  apply(saved());
+  apply(current());
+
+  // pagina lasciata aperta: al cambio di fascia il tema si aggiorna da solo
+  function refresh() { apply(current()); }
+  setInterval(refresh, 60000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) refresh(); });
 
   document.addEventListener('DOMContentLoaded', function () {
     // Il tasto c'e' solo nel footer della home; le altre pagine usano la scelta salvata
@@ -32,7 +56,7 @@
     label();
     btn.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      apply(next); save(next); label();
+      apply(next); set(next + '|' + period().id); label();
     });
     btn.classList.add('theme-trigger--footer');
     var group = document.createElement('div');
