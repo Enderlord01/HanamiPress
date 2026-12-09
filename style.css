@@ -2261,7 +2261,7 @@ body:has(.nav-hamburger.is-open) .search-bar {
    TEMA SCURO: il crema diventa grigio al 90% (nero 90%)
    =========================== */
 :root[data-theme="dark"] {
-  --cream: #1a1a1a;
+  --cream: #000014;
   --pink: #ff87ff;
   --green: #ff87ff;
   --salmon: #ff87ff;
