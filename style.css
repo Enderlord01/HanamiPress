@@ -16,6 +16,7 @@
   --salmon: #ff5555;
   --yellow: #ff5555;
   --cream: #ffffeb;
+  --accent: #ff87ff; /* sfondo product header e tasti aggiungi al carrello, titolo card in hover */
 }
 
 html {
@@ -173,7 +174,7 @@ img {
   font-size: 1.5rem; /* = .product-name: stessa grandezza ovunque */
   font-weight: 100;
   text-transform: uppercase;
-  background-color: var(--salmon);
+  background-color: var(--accent);
   color: var(--cream);
 }
 
@@ -320,7 +321,7 @@ img {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--cream);
-  background-color: var(--salmon);
+  background-color: var(--accent);
   border: none;
   padding: 0.45rem 0.85rem;
   cursor: pointer;
@@ -337,7 +338,7 @@ img {
 .product-buy:hover {
   background-color: var(--cream);
   color: var(--pink);
-  outline: 2px solid var(--salmon);
+  outline: 2px solid var(--accent);
   transform: rotate(-3deg);
 }
 
@@ -1571,7 +1572,7 @@ img {
   margin-left: auto; /* a destra del prezzo */
   padding: 0.85rem 1.5rem;
   font-size: 0.85rem;
-  background-color: var(--salmon);
+  background-color: var(--accent);
   color: var(--cream);
 }
 
@@ -1631,7 +1632,7 @@ img {
 /* Solo con il mouse: su touch il colore resterebbe dopo il tocco */
 @media (hover: hover) {
   .product-card:hover .product-name {
-    color: #004b4b;
+    color: var(--accent);
   }
 }
 
@@ -2267,6 +2268,7 @@ body:has(.nav-hamburger.is-open) .search-bar {
   --salmon: #ff87ff;
   --yellow: #ff87ff;
   --border: 1px solid #ff87ff;
+  --accent: #ff5555;
 }
 
 .theme-trigger {
