@@ -523,7 +523,6 @@ img {
 /* Secondo ticker: direzione opposta, sfondo giallo e testo verde */
 .ticker-section--reverse {
   background-color: var(--yellow);
-  border-bottom: 1px solid var(--cream); 
 }
 
 .ticker-section--reverse .ticker-track {
