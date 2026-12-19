@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/><script src="/i18n/fr.js"></script>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Politique de cookies — Hanami Press</title>
+<meta content="noindex" name="robots"/>
+<link href="/style.css" rel="stylesheet"/>
+<link href="/mobile.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;display=swap" rel="stylesheet"/>
+<script src="/theme.js"></script>
+
+
+
+
+<script src="/lang.js"></script>
+<link href="https://hanamipress.xyz/fr/cookie-policy.html" rel="canonical"/>
+<link href="https://hanamipress.xyz/cookie-policy.html" hreflang="it" rel="alternate"/>
+<link href="https://hanamipress.xyz/en/cookie-policy.html" hreflang="en" rel="alternate"/>
+<link href="https://hanamipress.xyz/fr/cookie-policy.html" hreflang="fr" rel="alternate"/>
+<link href="https://hanamipress.xyz/cookie-policy.html" hreflang="x-default" rel="alternate"/>
+</head>
+<body>
+<!-- HEADER -->
+<header class="site-header">
+<a class="site-logo" href="/fr/">Hanami Press</a>
+<nav class="site-nav">
+<a href="/fr/catalogo.html">Catalogue</a>
+<a href="/fr/zine.html">Zine</a>
+<a href="/fr/stampe.html">Estampes</a>
+<a href="/fr/eventi.html">Événements</a>
+<a href="/fr/autori.html">Auteurs</a>
+<a href="/fr/contatti.html">Contact</a>
+</nav>
+<!-- CERCA -->
+<button aria-expanded="false" aria-label="Rechercher" class="search-trigger" id="search-trigger">
+<svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5L21 21"></path></svg>
+</button>
+<!-- CARRELLO -->
+<button aria-label="Ouvrir le panier" class="cart-trigger" id="cart-trigger">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+<circle cx="9" cy="21" r="1"></circle>
+<circle cx="20" cy="21" r="1"></circle>
+<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+</svg>
+<span class="cart-count" id="cart-count">0</span>
+</button>
+<button aria-label="Menu" class="nav-hamburger" onclick="this.classList.toggle('is-open'); document.getElementById('nav-mobile').classList.toggle('is-open')">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</header>
+<nav class="nav-mobile" id="nav-mobile">
+<a href="/fr/catalogo.html">Catalogue</a>
+<a href="/fr/zine.html">Zine</a>
+<a href="/fr/stampe.html">Estampes</a>
+<a href="/fr/eventi.html">Événements</a>
+<a href="/fr/autori.html">Auteurs</a>
+<a href="/fr/contatti.html">Contact</a>
+</nav>
+<!-- PANNELLO CARRELLO -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-panel" id="cart-panel">
+<div class="cart-panel-header">
+<span class="cart-panel-title">Panier</span>
+<button aria-label="Fermer le panier" class="cart-close" id="cart-close">×</button>
+</div>
+<div class="cart-empty" id="cart-empty">
+<span>Votre panier est vide</span>
+</div>
+<div class="cart-items" id="cart-items"></div>
+<div class="cart-footer" id="cart-footer" style="display: none;">
+<div class="cart-zone-select">
+<label class="cart-zone-label" for="cart-zone">Livraison</label>
+<select class="cart-zone-dropdown" id="cart-zone">
+<option value="italy">Italie</option>
+<option value="eu">Union européenne</option>
+<option value="world">Reste du monde</option>
+</select>
+</div>
+<div class="cart-totals">
+<div class="cart-totals-row">
+<span>Sous-total</span>
+<span id="cart-subtotal">€0.00</span>
+</div>
+<div class="cart-totals-row">
+<span>Livraison</span>
+<span id="cart-shipping">€0.00</span>
+</div>
+<div class="cart-totals-row cart-totals-row--total">
+<span>Total</span>
+<span id="cart-total">€0.00</span>
+</div>
+</div>
+<button class="cart-checkout-btn" id="cart-checkout-btn">Passer au paiement</button>
+</div>
+</aside>
+<!-- TICKER -->
+<div class="ticker-section">
+<div class="ticker-track">
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Estampes</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pin's</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Estampes</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pin's</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Estampes</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pin's</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Estampes</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pin's</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Estampes</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pin's</span>
+<span class="ticker-dot">·</span>
+</div>
+</div>
+<div class="products-header">
+<span>Politique de cookies</span>
+</div>
+<section class="legal-section">
+<!-- INDICE LATERALE -->
+<nav class="legal-index">
+<span class="legal-index-label">Sommaire</span>
+<a class="legal-index-link" href="#cosa-sono"><span class="legal-index-num">01</span>Qu'est-ce qu'un cookie</a>
+<a class="legal-index-link" href="#tecnici"><span class="legal-index-num">02</span>Cookies techniques</a>
+<a class="legal-index-link" href="#terze-parti"><span class="legal-index-num">03</span>Services tiers</a>
+<a class="legal-index-link" href="#gestione"><span class="legal-index-num">04</span>Gérer les cookies</a>
+</nav>
+<div class="legal-content">
+<p class="legal-updated">Dernière mise à jour : 7 septembre 2026</p>
+<article class="legal-block" id="cosa-sono">
+<span class="legal-block-num">01</span>
+<h2 class="legal-heading">Qu'est-ce qu'un cookie</h2>
+<p class="legal-text">Les cookies sont de petits fichiers texte que les sites visités envoient à votre appareil, où ils sont enregistrés pour être renvoyés à ces mêmes sites lors de votre prochaine visite.</p>
+</article>
+<article class="legal-block" id="tecnici">
+<span class="legal-block-num">02</span>
+<h2 class="legal-heading">Cookies techniques (toujours actifs)</h2>
+<p class="legal-text">Nécessaires au fonctionnement du site. Ils ne requièrent pas de consentement.</p>
+<ul class="legal-list">
+<li><strong>Panier (localStorage)</strong> — enregistre sur votre appareil les produits que vous ajoutez au panier, afin qu'ils restent sauvegardés même si vous fermez la page.</li>
+<li><strong>Préférences de cookies</strong> — mémorise le choix que vous faites sur ce bandeau.</li>
+</ul>
+</article>
+<article class="legal-block" id="terze-parti">
+<span class="legal-block-num">03</span>
+<h2 class="legal-heading">Cookies et services tiers</h2>
+<p class="legal-text">Certains services externes utilisés par le site peuvent déposer leurs propres cookies ou collecter des données techniques (comme l'adresse IP) :</p>
+<ul class="legal-list">
+<li><strong>Google Fonts</strong> — charge des polices depuis les serveurs de Google ; peut transmettre votre adresse IP à Google. <a class="legal-link" href="https://policies.google.com/privacy" target="_blank">Politique de confidentialité de Google</a></li>
+<li><strong>Stripe</strong> — dépose des cookies pour la sécurité et la prévention de la fraude pendant le paiement. <a class="legal-link" href="https://stripe.com/it/privacy" target="_blank">Politique de confidentialité de Stripe</a></li>
+<li><strong>PayPal</strong> — dépose des cookies pendant le paiement PayPal. <a class="legal-link" href="https://www.paypal.com/it/webapps/mpp/ua/privacy-full" target="_blank">Politique de confidentialité de PayPal</a></li>
+</ul>
+</article>
+<article class="legal-block" id="gestione">
+<span class="legal-block-num">04</span>
+<h2 class="legal-heading">Comment gérer les cookies</h2>
+<p class="legal-text">Vous pouvez modifier vos préférences à tout moment en cliquant sur le bouton ci-dessous, ou gérer les cookies directement depuis les paramètres de votre navigateur.</p>
+<button class="legal-button" id="reopen-cookie-settings">Gérer les préférences de cookies</button>
+</article>
+</div>
+</section>
+<!-- WORDMARK -->
+<section class="wordmark-section">
+<span class="wordmark-text">Hanami Press</span>
+</section>
+<footer class="site-footer">
+<div class="footer-left">
+<nav class="footer-legal">
+<a href="/fr/cookie-policy.html">Cookie</a>
+<a href="/fr/privacy.html">Confidentialité</a>
+<a href="/fr/termini.html">Conditions</a>
+</nav>
+<span class="footer-copy">Hanami Press, 2026</span>
+</div>
+<a aria-label="Instagram" class="footer-instagram" href="https://www.instagram.com/hanami.press" rel="noopener" target="_blank">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+<rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+<circle cx="12" cy="12" r="4"></circle>
+<circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle>
+</svg>
+</a>
+</footer>
+<script src="/cart.js"></script>
+<script src="/search.js"></script>
+<script src="/cookie-consent.js"></script>
+<script>
+    document.getElementById('reopen-cookie-settings').addEventListener('click', () => {
+      localStorage.removeItem('hanami_cookie_consent');
+      window.location.reload();
+    });
+  </script>
+<script src="/wordmark.js"></script>
+</body>
+</html>

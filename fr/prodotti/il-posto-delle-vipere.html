@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/><script src="/i18n/fr.js"></script>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Il posto delle vipere de Alice Savini — Hanami Press</title>
+<link href="/style.css" rel="stylesheet"/>
+<link href="/mobile.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;display=swap" rel="stylesheet"/>
+<script src="/theme.js"></script>
+
+
+
+
+<script src="/lang.js"></script>
+<link href="https://hanamipress.xyz/fr/prodotti/il-posto-delle-vipere.html" rel="canonical"/>
+<link href="https://hanamipress.xyz/prodotti/il-posto-delle-vipere.html" hreflang="it" rel="alternate"/>
+<link href="https://hanamipress.xyz/en/prodotti/il-posto-delle-vipere.html" hreflang="en" rel="alternate"/>
+<link href="https://hanamipress.xyz/fr/prodotti/il-posto-delle-vipere.html" hreflang="fr" rel="alternate"/>
+<link href="https://hanamipress.xyz/prodotti/il-posto-delle-vipere.html" hreflang="x-default" rel="alternate"/>
+</head>
+<body>
+<!-- HEADER -->
+<header class="site-header">
+<a class="site-logo" href="/fr/">Hanami Press</a>
+<nav class="site-nav">
+<a href="/fr/catalogo.html">Catalogue</a>
+<a href="/fr/zine.html">Zine</a>
+<a href="/fr/stampe.html">Estampes</a>
+<a href="/fr/eventi.html">Événements</a>
+<a href="/fr/autori.html">Auteurs</a>
+<a href="/fr/contatti.html">Contact</a>
+</nav>
+<div class="site-header-right">
+<button aria-expanded="false" aria-label="Rechercher" class="search-trigger" id="search-trigger">
+<svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5L21 21"></path></svg>
+</button>
+<button aria-label="Ouvrir le panier" class="cart-trigger" id="cart-trigger">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+<circle cx="9" cy="21" r="1"></circle>
+<circle cx="20" cy="21" r="1"></circle>
+<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+</svg>
+<span class="cart-count" id="cart-count">0</span>
+</button>
+<button aria-label="Menu" class="nav-hamburger" onclick="this.classList.toggle('is-open'); document.getElementById('nav-mobile').classList.toggle('is-open')">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</header>
+<nav class="nav-mobile" id="nav-mobile">
+<a href="/fr/catalogo.html">Catalogue</a>
+<a href="/fr/zine.html">Zine</a>
+<a href="/fr/stampe.html">Estampes</a>
+<a href="/fr/eventi.html">Événements</a>
+<a href="/fr/autori.html">Auteurs</a>
+<a href="/fr/contatti.html">Contact</a>
+</nav>
+<!-- PANNELLO CARRELLO -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-panel" id="cart-panel">
+<div class="cart-panel-header">
+<span class="cart-panel-title">Panier</span>
+<button aria-label="Fermer le panier" class="cart-close" id="cart-close">×</button>
+</div>
+<div class="cart-empty" id="cart-empty"><span>Votre panier est vide</span></div>
+<div class="cart-items" id="cart-items"></div>
+<div class="cart-footer" id="cart-footer" style="display: none;">
+<div class="cart-zone-select">
+<label class="cart-zone-label" for="cart-zone">Livraison</label>
+<select class="cart-zone-dropdown" id="cart-zone">
+<option value="italy">Italie</option>
+<option value="eu">Union européenne</option>
+<option value="world">Reste du monde</option>
+</select>
+</div>
+<div class="cart-totals">
+<div class="cart-totals-row"><span>Sous-total</span><span id="cart-subtotal">€0.00</span></div>
+<div class="cart-totals-row"><span>Livraison</span><span id="cart-shipping">€0.00</span></div>
+<div class="cart-totals-row cart-totals-row--total"><span>Total</span><span id="cart-total">€0.00</span></div>
+</div>
+<button class="cart-checkout-btn" id="cart-checkout-btn">Passer au paiement</button>
+</div>
+</aside>
+<!-- ===========================================================
+       PAGINA PRODOTTO — MODELLO
+       Per un nuovo prodotto cambia: <title>, titolo, autore,
+       immagini, descrizione, specifiche, prezzo, attributi data-*
+       del bottone e i prodotti in "Ti potrebbe piacere".
+
+       Ordine su MOBILE (gestito dal CSS, non serve toccare l'HTML):
+       Titolo > Autore > Carosello foto > Informazioni >
+       Ti potrebbe piacere > Footer
+       =========================================================== -->
+<main class="pp">
+<!-- Le due colonne stanno nel loro contenitore: la scheda fissa si
+         ferma qui e non copre "Ti potrebbe piacere" -->
+<div class="pp-main">
+<!-- GALLERIA
+         Desktop: foto in colonna, scorrono con la pagina.
+         Mobile: carosello orizzontale con pallini. -->
+<div class="pp-gallery">
+<div class="pp-gallery-track">
+<img alt="Il posto delle vipere — recto" class="pp-gallery-slide" src="/img/Img%20nuove/vipere_fronte.png"/>
+<img alt="Il posto delle vipere — verso" class="pp-gallery-slide" src="/img/Img%20nuove/vipere_retro.png"/>
+<!-- Aggiungi o rimuovi <img class="pp-gallery-slide"> a piacere:
+             i pallini su mobile si adattano da soli -->
+</div>
+<div aria-hidden="true" class="pp-dots"></div>
+</div>
+<!-- SCHEDA PRODOTTO
+         Desktop: colonna destra fissa.
+         Mobile: titolo e autore stanno sopra la galleria, il resto sotto. -->
+<aside class="pp-side">
+<header class="pp-head">
+<h1 class="pp-title">Il posto delle vipere</h1>
+<a class="pp-author" href="/fr/autori.html">Alice Savini</a>
+</header>
+<div class="pp-details">
+<span class="pp-tag">Zine</span>
+<p class="pp-description"></p>
+<dl class="pp-specs">
+<div class="pp-spec"><dt>Auteur</dt><dd>Alice Savini</dd></div>
+<div class="pp-spec"><dt>Année</dt><dd>2025</dd></div>
+<div class="pp-spec"><dt>Pages</dt><dd></dd></div>
+<div class="pp-spec"><dt>Reliure</dt><dd>Agrafé</dd></div>
+<div class="pp-spec"><dt>Format</dt><dd>13cm x 18cm</dd></div>
+<div class="pp-spec"><dt>Papier</dt><dd>250gsm + 80gsm</dd></div>
+<div class="pp-spec"><dt>Couleur</dt><dd>N/B</dd></div>
+</dl>
+<div class="pp-purchase">
+<span class="pp-price">€7</span>
+<button class="product-buy" data-category="zine" data-image="/img/Img%20nuove/vipere_fronte.png" data-name="Il posto delle vipere" data-price="7">Ajouter au panier</button>
+</div>
+</div>
+</aside>
+</div><!-- /pp-main -->
+<!-- Ti potrebbe piacere (stesse classi della home) -->
+<section class="products-section pp-related">
+<div class="products-header">
+<span>Vous pourriez aussi aimer</span>
+</div>
+<div class="products-grid">
+<article class="product-card">
+<div class="product-image-wrap">
+<img alt="Primavera 2025 - Risograph A4" class="img-default" src="/img/stampe/victor/primavera_01.jpg"/>
+<img alt="Primavera 2025 - Risograph A4" class="img-hover" src="/img/stampe/victor/primavera_02.jpg"/>
+<span class="product-number">#014</span>
+</div>
+<div class="product-info">
+<div class="product-meta">
+<a class="product-link" href="/fr/prodotti/primavera-2025.html"><span class="product-name">Primavera 2025 - Risograph A4</span></a>
+<span class="product-tag">Estampe</span>
+</div>
+<span class="product-author">Vic Annibalini</span>
+<div class="product-bottom">
+<span class="product-price">€10</span>
+<button aria-label="Ajouter au panier" class="product-buy" data-category="stampa" data-image="/img/stampe/victor/primavera_01.jpg" data-name="Primavera 2025 - Risograph A4" data-price="10" title="Ajouter au panier"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 4) scale(.8)"><circle cx="9" cy="21" r="1.2"></circle><circle cx="20" cy="21" r="1.2"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></g><path d="M20 1.6v4.8M17.6 4h4.8"></path></svg></button>
+</div>
+</div>
+</article>
+<article class="product-card">
+<div class="product-image-wrap">
+<img alt="Nostalgia Miseria" class="img-default" src="/img/Img%20nuove/nostalgia_miseria_fronte.png"/>
+<img alt="Nostalgia Miseria" class="img-hover" src="/img/Img%20nuove/nostalgia_miseria_retro.png"/>
+<span class="product-number">#010</span>
+</div>
+<div class="product-info">
+<div class="product-meta">
+<a class="product-link" href="/fr/prodotti/nostalgia-miseria.html"><span class="product-name">Nostalgia Miseria</span></a>
+<span class="product-tag">Zine</span>
+</div>
+<span class="product-author">L0sergod</span>
+<div class="product-bottom">
+<span class="product-price">€7</span>
+<button aria-label="Ajouter au panier" class="product-buy" data-category="zine" data-image="/img/Img%20nuove/nostalgia_miseria_fronte.png" data-name="Nostalgia Miseria" data-price="7" title="Ajouter au panier"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 4) scale(.8)"><circle cx="9" cy="21" r="1.2"></circle><circle cx="20" cy="21" r="1.2"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></g><path d="M20 1.6v4.8M17.6 4h4.8"></path></svg></button>
+</div>
+</div>
+</article>
+<article class="product-card">
+<div class="product-image-wrap">
+<img alt="Dark Magic Bros" class="img-default" src="/img/Img%20nuove/dark_magic_bros_fronte.png"/>
+<img alt="Dark Magic Bros" class="img-hover" src="/img/Img%20nuove/dark_magic_bros_retro.png"/>
+<span class="product-number">#007</span>
+</div>
+<div class="product-info">
+<div class="product-meta">
+<a class="product-link" href="/fr/prodotti/dark-magic-bros.html"><span class="product-name">Dark Magic Bros</span></a>
+<span class="product-tag">Zine</span>
+</div>
+<span class="product-author">Deth P. Sun</span>
+<div class="product-bottom">
+<span class="product-price">€5</span>
+<button aria-label="Ajouter au panier" class="product-buy" data-category="zine" data-image="/img/Img%20nuove/dark_magic_bros_fronte.png" data-name="Dark Magic Bros" data-price="5" title="Ajouter au panier"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 4) scale(.8)"><circle cx="9" cy="21" r="1.2"></circle><circle cx="20" cy="21" r="1.2"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></g><path d="M20 1.6v4.8M17.6 4h4.8"></path></svg></button>
+</div>
+</div>
+</article>
+<article class="product-card">
+<div class="product-image-wrap">
+<img alt="Pixelgore" class="img-default" src="/img/Img%20nuove/pixelgore_fronte.png"/>
+<img alt="Pixelgore" class="img-hover" src="/img/Img%20nuove/pixelgore_retro.png"/>
+<span class="product-number">#011</span>
+</div>
+<div class="product-info">
+<div class="product-meta">
+<a class="product-link" href="/fr/prodotti/pixelgore.html"><span class="product-name">Pixelgore</span></a>
+<span class="product-tag">Zine</span>
+</div>
+<span class="product-author">???</span>
+<div class="product-bottom">
+<span class="product-price">€5</span>
+<button aria-label="Ajouter au panier" class="product-buy" data-category="zine" data-image="/img/Img%20nuove/pixelgore_fronte.png" data-name="Pixelgore" data-price="5" title="Ajouter au panier"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 4) scale(.8)"><circle cx="9" cy="21" r="1.2"></circle><circle cx="20" cy="21" r="1.2"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></g><path d="M20 1.6v4.8M17.6 4h4.8"></path></svg></button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pallini: indicano quale card si sta guardando (visibili su mobile e iPad, dove le card scorrono) -->
+<div aria-hidden="true" class="pp-related-dots"></div>
+<div class="products-footer">
+<a class="view-all" href="/fr/catalogo.html">Tout voir →</a>
+</div>
+</section>
+</main>
+<script src="/cart.js"></script>
+<script src="/search.js"></script>
+<script src="/cookie-consent.js"></script>
+<!-- Pallini del carosello (visibili solo su mobile) -->
+<script>
+    (function () {
+      const track = document.querySelector('.pp-gallery-track');
+      const dotsBox = document.querySelector('.pp-dots');
+      if (!track || !dotsBox) return;
+
+      const slides = track.querySelectorAll('.pp-gallery-slide');
+      if (slides.length <= 1) { dotsBox.style.display = 'none'; return; }
+
+      slides.forEach((_, i) => {
+        const dot = document.createElement('button');
+        dot.className = 'pp-dot' + (i === 0 ? ' is-active' : '');
+        dot.setAttribute('aria-label', 'Vai alla foto ' + (i + 1));
+        dot.addEventListener('click', () => {
+          track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+        });
+        dotsBox.appendChild(dot);
+      });
+
+      const dots = dotsBox.querySelectorAll('.pp-dot');
+      track.addEventListener('scroll', () => {
+        const index = Math.round(track.scrollLeft / track.clientWidth);
+        dots.forEach((d, i) => d.classList.toggle('is-active', i === index));
+      }, { passive: true });
+    })();
+  </script>
+<script src="/related.js"></script>
+</body>
+</html>

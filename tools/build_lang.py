@@ -17,14 +17,19 @@ from bs4 import BeautifulSoup, NavigableString, Comment, Doctype, Declaration
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://hanamipress.xyz'
-LANGS = ['en']
+LANGS = ['en', 'fr']
 SKIP_DIRS = {'tools', 'test0626', 'img', 'translations', 'i18n', 'en', 'node_modules'}
 ASSET_EXT = re.compile(r'\.(css|js|png|jpe?g|gif|webp|svg|ico|webm|mp4|woff2?|json|txt|xml)$', re.I)
 TEXT_ATTRS = ('title', 'aria-label', 'alt', 'placeholder')
 META_NAMES = {'description', 'og:title', 'og:description', 'twitter:title', 'twitter:description'}
-MONTHS_EN = {'gennaio': 'January', 'febbraio': 'February', 'marzo': 'March', 'aprile': 'April', 'maggio': 'May',
-             'giugno': 'June', 'luglio': 'July', 'agosto': 'August', 'settembre': 'September',
-             'ottobre': 'October', 'novembre': 'November', 'dicembre': 'December'}
+MONTHS = {
+    'en': {'gennaio': 'January', 'febbraio': 'February', 'marzo': 'March', 'aprile': 'April', 'maggio': 'May',
+           'giugno': 'June', 'luglio': 'July', 'agosto': 'August', 'settembre': 'September',
+           'ottobre': 'October', 'novembre': 'November', 'dicembre': 'December'},
+    'fr': {'gennaio': 'janvier', 'febbraio': 'février', 'marzo': 'mars', 'aprile': 'avril', 'maggio': 'mai',
+           'giugno': 'juin', 'luglio': 'juillet', 'agosto': 'août', 'settembre': 'septembre',
+           'ottobre': 'octobre', 'novembre': 'novembre', 'dicembre': 'décembre'},
+}
 
 
 # Regole per i testi che seguono sempre lo stesso schema (descrizioni delle foto, titoli delle pagine)
@@ -35,6 +40,13 @@ RULES = {'en': [
     (r'^(.+) — interni( \d+)?$', r'\1 — inside pages\2'),
     (r'^(.+) di (.+) — Hanami Press$', r'\1 by \2 — Hanami Press'),
     (r'^Instagram di (.+?)\.?$', r'Instagram of \1'),
+], 'fr': [
+    (r'^(.+) — foto (\d+)$', r'\1 — photo \2'),
+    (r'^(.+) — fronte$', r'\1 — recto'),
+    (r'^(.+) — retro$', r'\1 — verso'),
+    (r'^(.+) — interni( \d+)?$', r'\1 — pages intérieures\2'),
+    (r'^(.+) di (.+) — Hanami Press$', r'\1 de \2 — Hanami Press'),
+    (r'^Instagram di (.+?)\.?$', r'Instagram de \1'),
 ]}
 
 
@@ -48,14 +60,15 @@ def has_letters(s):
 
 def date_auto(s, lang):
     """'20 Dicembre 2026' -> '20 December 2026' (solo se contiene un mese)."""
-    if lang != 'en':
+    months = MONTHS.get(lang)
+    if not months:
         return None
     low = s.lower()
-    if not any(m in low for m in MONTHS_EN):
+    if not any(m in low for m in months):
         return None
-    if re.search(r'[a-z]{4,}', re.sub('|'.join(MONTHS_EN), '', low)):
+    if re.search(r'[a-z]{4,}', re.sub('|'.join(months), '', low)):
         return None  # c'e' altro testo oltre alla data
-    return re.sub('|'.join(MONTHS_EN), lambda m: MONTHS_EN[m.group(0).lower()], s, flags=re.I)
+    return re.sub('|'.join(months), lambda m: months[m.group(0).lower()], s, flags=re.I)
 
 
 def page_sources():
@@ -226,8 +239,8 @@ def write_js(lang, table):
 def main():
     check = '--check' in sys.argv
     sources = page_sources()
-    all_missing = {}
     for lang in LANGS:
+        all_missing = {}
         table = load_table(lang)
         for src in sources:
             html = open(os.path.join(ROOT, src), encoding='utf-8').read()
@@ -252,6 +265,9 @@ def main():
             open(out, 'w', encoding='utf-8').write(soup.decode(formatter='minimal'))
         if not check:
             write_js(lang, table)
+        miss = {k: sorted(v) for k, v in sorted(all_missing.items())}
+        json.dump(miss, open(os.path.join(ROOT, 'translations', 'missing-%s.json' % lang), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print(lang, '| pagine:', len(sources), '| testi senza traduzione:', len(miss))
     if not check:
         # pagine italiane: aggiungo solo hreflang e lang.js, senza toccare il resto del file
         for src in sources:
@@ -266,14 +282,17 @@ def main():
                 for l, u in urls.items():
                     add += '  <link rel="alternate" hreflang="%s" href="%s">\n' % (l, u)
                 add += '  <link rel="alternate" hreflang="x-default" href="%s">\n' % urls['it']
+            else:
+                for l in LANGS:
+                    if 'hreflang="%s"' % l not in html:
+                        line = '  <link rel="alternate" hreflang="%s" href="%s">\n' % (l, SITE + lang_path(src, l))
+                        html = html.replace('  <link rel="alternate" hreflang="x-default"', line + '  <link rel="alternate" hreflang="x-default"', 1)
+                        open(p, 'w', encoding='utf-8').write(html)
             if '/lang.js' not in html:
                 add += '  <script src="/lang.js"></script>\n'
             if add:
                 html = html.replace('</head>', add + '</head>', 1)
                 open(p, 'w', encoding='utf-8').write(html)
-    out = {k: sorted(v) for k, v in sorted(all_missing.items())}
-    json.dump(out, open(os.path.join(ROOT, 'translations', 'missing-%s.json' % LANGS[0]), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print('pagine:', len(sources), '| testi senza traduzione:', len(out))
 
 
 if __name__ == '__main__':
