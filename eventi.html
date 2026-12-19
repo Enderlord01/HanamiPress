@@ -14,6 +14,11 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
   <script src="/theme.js"></script>
+  <link rel="canonical" href="https://hanamipress.xyz/eventi.html">
+  <link rel="alternate" hreflang="it" href="https://hanamipress.xyz/eventi.html">
+  <link rel="alternate" hreflang="en" href="https://hanamipress.xyz/en/eventi.html">
+  <link rel="alternate" hreflang="x-default" href="https://hanamipress.xyz/eventi.html">
+  <script src="/lang.js"></script>
 </head>
 <body>
 
@@ -223,10 +228,10 @@
       const num = String(mercatini.length - i).padStart(3, '0');
       const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${m.coords[0]},${m.coords[1]}`;
       const ig = m.instagram
-        ? `<dt>Instagram</dt><dd><a href="${m.instagram}" target="_blank" rel="noopener">Apri profilo</a></dd>`
+        ? `<dt>Instagram</dt><dd><a href="${m.instagram}" target="_blank" rel="noopener">${t('Apri profilo')}</a></dd>`
         : '';
       const lk = m.link
-        ? `<dt>Evento</dt><dd><a href="${m.link}" target="_blank" rel="noopener">Sito dell'evento</a></dd>`
+        ? `<dt>${t('Evento')}</dt><dd><a href="${m.link}" target="_blank" rel="noopener">${t("Sito dell'evento")}</a></dd>`
         : '';
       const el = document.createElement('details');
       el.className = 'event-item';
@@ -237,11 +242,11 @@
         </summary>
         <div class="event-body"><div class="event-inner">
           <dl class="event-details">
-            <dt>Nome</dt><dd>${m.nome}</dd>
-            <dt>Data</dt><dd>${m.data}</dd>
-            <dt>Città</dt><dd>${m.citta}</dd>
+            <dt>${t('Nome')}</dt><dd>${m.nome}</dd>
+            <dt>${t('Data')}</dt><dd>${tDate(m.data)}</dd>
+            <dt>${t('Città')}</dt><dd>${m.citta}</dd>
             ${lk}
-            <dt>Mappa</dt><dd><a href="${mapsUrl}" target="_blank" rel="noopener">Apri mappa</a></dd>
+            <dt>${t('Mappa')}</dt><dd><a href="${mapsUrl}" target="_blank" rel="noopener">${t('Apri mappa')}</a></dd>
             ${ig}
           </dl>
         </div></div>`;
@@ -317,7 +322,7 @@
           <div class="popup-citta"><strong>${m.citta}</strong></div>
           <div class="popup-event">
             <strong>${m.nome}</strong><br>
-            <span>${m.data}</span>
+            <span>${tDate(m.data)}</span>
           </div>
         `);
       markers.addLayer(marker);

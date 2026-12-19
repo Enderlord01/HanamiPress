@@ -79,7 +79,7 @@
       (function (i) {
         var d = document.createElement('button');
         d.className = 'hc-dot';
-        d.setAttribute('aria-label', 'Vai alla foto ' + (i + 1));
+        d.setAttribute('aria-label', t('Vai alla foto') + ' ' + (i + 1));
         d.addEventListener('click', function () {
           var cur = Math.round(track.scrollLeft / slideW());
           var curMod = ((cur % N) + N) % N;

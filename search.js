@@ -14,7 +14,7 @@
   function load() {
     if (products) return Promise.resolve(products);
     if (loading) return loading;
-    loading = fetch('/catalogo.html').then(function (r) { return r.text(); }).then(function (html) {
+    loading = fetch(langHref('/catalogo.html')).then(function (r) { return r.text(); }).then(function (html) {
       var doc = new DOMParser().parseFromString(html, 'text/html');
       products = Array.prototype.map.call(doc.querySelectorAll('.product-card'), function (c) {
         var q = function (s) { var e = c.querySelector(s); return e ? e.textContent.trim() : ''; };
@@ -36,8 +36,8 @@
     bar.className = 'search-bar';
     bar.setAttribute('role', 'search');
     bar.innerHTML =
-      '<input type="search" class="search-input" placeholder="Cerca…" aria-label="Cerca nel sito" autocomplete="off" spellcheck="false">' +
-      '<button type="button" class="search-close" aria-label="Chiudi ricerca"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>' +
+      '<input type="search" class="search-input" placeholder="' + t('Cerca…') + '" aria-label="' + t('Cerca nel sito') + '" autocomplete="off" spellcheck="false">' +
+      '<button type="button" class="search-close" aria-label="' + t('Chiudi ricerca') + '"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>' +
       '<div class="search-results" hidden></div>';
     input = bar.querySelector('.search-input');
     results = bar.querySelector('.search-results');
@@ -66,7 +66,7 @@
       if (!found.length) {
         var none = document.createElement('p');
         none.className = 'search-empty';
-        none.textContent = 'Nessun risultato';
+        none.textContent = t('Nessun risultato');
         results.appendChild(none);
       }
       found.forEach(function (p) {

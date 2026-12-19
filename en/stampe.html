@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><script src="/i18n/en.js"></script>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Prints - Hanami Press</title>
+<link href="/style.css" rel="stylesheet"/>
+<link href="/mobile.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;display=swap" rel="stylesheet"/>
+<script src="/theme.js"></script>
+
+
+
+
+<script src="/lang.js"></script>
+<link href="https://hanamipress.xyz/en/stampe.html" rel="canonical"/>
+<link href="https://hanamipress.xyz/stampe.html" hreflang="it" rel="alternate"/>
+<link href="https://hanamipress.xyz/en/stampe.html" hreflang="en" rel="alternate"/>
+<link href="https://hanamipress.xyz/stampe.html" hreflang="x-default" rel="alternate"/>
+</head>
+<body>
+<!-- HEADER -->
+<header class="site-header">
+<a class="site-logo" href="/en/">Hanami Press</a>
+<nav class="site-nav">
+<a href="/en/catalogo.html">Catalog</a>
+<a href="/en/zine.html">Zine</a>
+<a href="/en/stampe.html">Prints</a>
+<a href="/en/eventi.html">Events</a>
+<a href="/en/autori.html">Authors</a>
+<a href="/en/contatti.html">Contact</a>
+</nav>
+<!-- CERCA -->
+<button aria-expanded="false" aria-label="Search" class="search-trigger" id="search-trigger">
+<svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5L21 21"></path></svg>
+</button>
+<!-- CARRELLO -->
+<button aria-label="Open cart" class="cart-trigger" id="cart-trigger">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+<circle cx="9" cy="21" r="1"></circle>
+<circle cx="20" cy="21" r="1"></circle>
+<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+</svg>
+<span class="cart-count" id="cart-count">0</span>
+</button>
+<button aria-label="Menu" class="nav-hamburger" onclick="this.classList.toggle('is-open'); document.getElementById('nav-mobile').classList.toggle('is-open')">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</header>
+<nav class="nav-mobile" id="nav-mobile">
+<a href="/en/catalogo.html">Catalog</a>
+<a href="/en/zine.html">Zine</a>
+<a href="/en/stampe.html">Prints</a>
+<a href="/en/eventi.html">Events</a>
+<a href="/en/autori.html">Authors</a>
+<a href="/en/contatti.html">Contact</a>
+</nav>
+<!-- PANNELLO CARRELLO -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-panel" id="cart-panel">
+<div class="cart-panel-header">
+<span class="cart-panel-title">Cart</span>
+<button aria-label="Close cart" class="cart-close" id="cart-close">×</button>
+</div>
+<div class="cart-empty" id="cart-empty">
+<span>Your cart is empty</span>
+</div>
+<div class="cart-items" id="cart-items"></div>
+<div class="cart-footer" id="cart-footer" style="display: none;">
+<div class="cart-zone-select">
+<label class="cart-zone-label" for="cart-zone">Shipping</label>
+<select class="cart-zone-dropdown" id="cart-zone">
+<option value="italy">Italy</option>
+<option value="eu">European Union</option>
+<option value="world">Rest of the world</option>
+</select>
+</div>
+<div class="cart-totals">
+<div class="cart-totals-row">
+<span>Subtotal</span>
+<span id="cart-subtotal">€0.00</span>
+</div>
+<div class="cart-totals-row">
+<span>Shipping</span>
+<span id="cart-shipping">€0.00</span>
+</div>
+<div class="cart-totals-row cart-totals-row--total">
+<span>Total</span>
+<span id="cart-total">€0.00</span>
+</div>
+</div>
+<button class="cart-checkout-btn" id="cart-checkout-btn">Go to checkout</button>
+</div>
+</aside>
+<!-- TICKER -->
+<div class="ticker-section">
+<div class="ticker-track">
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+</div>
+</div>
+<!-- PRODUCTS GRID -->
+<section class="products-section">
+<div class="products-header">
+<span>Prints</span>
+</div>
+<div class="products-grid">
+<article class="product-card">
+<div class="product-image-wrap">
+<img alt="Pony - Risograph A3" class="img-default" src="/img/Img%20nuove/riso_pony.png"/>
+<img alt="Pony - Risograph A3" class="img-hover" src="/img/pony_02.jpg"/>
+<span class="product-number">#020</span>
+</div>
+<div class="product-info">
+<div class="product-meta">
+<a class="product-link" href="/en/prodotti/pony.html"><span class="product-name">Pony - Risograph A3</span></a>
+<span class="product-tag">Print</span>
+</div>
+<span class="product-author">Shuai Ma</span>
+<div class="product-bottom">
+<span class="product-price">€15</span>
+<button aria-label="Add to cart" class="product-buy" data-category="stampa" data-image="/img/Img%20nuove/riso_pony.png" data-name="Pony - Risograph A3" data-price="15" title="Add to cart"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 4) scale(.8)"><circle cx="9" cy="21" r="1.2"></circle><circle cx="20" cy="21" r="1.2"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></g><path d="M20 1.6v4.8M17.6 4h4.8"></path></svg></button>
+</div>
+</div>
+</article>
+<article class="product-card">
+<div class="product-image-wrap">
+<img alt="Primavera 2025 - Risograph A4" class="img-default" src="/img/stampe/victor/primavera_01.jpg"/>
+<img alt="Primavera 2025 - Risograph A4" class="img-hover" src="/img/stampe/victor/primavera_02.jpg"/>
+<span class="product-number">#014</span>
+</div>
+<div class="product-info">
+<div class="product-meta">
+<a class="product-link" href="/en/prodotti/primavera-2025.html"><span class="product-name">Primavera 2025 - Risograph A4</span></a>
+<span class="product-tag">Print</span>
+</div>
+<span class="product-author">Vic Annibalini</span>
+<div class="product-bottom">
+<span class="product-price">€10</span>
+<button aria-label="Add to cart" class="product-buy" data-category="stampa" data-image="/img/stampe/victor/primavera_01.jpg" data-name="Primavera 2025 - Risograph A4" data-price="10" title="Add to cart"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 4) scale(.8)"><circle cx="9" cy="21" r="1.2"></circle><circle cx="20" cy="21" r="1.2"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></g><path d="M20 1.6v4.8M17.6 4h4.8"></path></svg></button>
+</div>
+</div>
+</article>
+<article class="product-card">
+<div class="product-image-wrap">
+<img alt="Blob Blob - Risograph 10x15" class="img-default" src="/img/Img%20nuove/riso_blob_blob.png"/>
+<img alt="Blob Blob - Risograph 10x15" class="img-hover" src="/img/Img%20nuove/riso_blob_blob.png"/>
+<span class="product-number">#008</span>
+</div>
+<div class="product-info">
+<div class="product-meta">
+<a class="product-link" href="/en/prodotti/blob-blob.html"><span class="product-name">Blob Blob - Risograph 10x15</span></a>
+<span class="product-tag">Print</span>
+</div>
+<span class="product-author">Chiara Simoni</span>
+<div class="product-bottom">
+<span class="product-price">€7</span>
+<button aria-label="Add to cart" class="product-buy" data-category="stampa" data-image="/img/Img%20nuove/riso_blob_blob.png" data-name="Blob Blob - Risograph 10x15" data-price="7" title="Add to cart"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 4) scale(.8)"><circle cx="9" cy="21" r="1.2"></circle><circle cx="20" cy="21" r="1.2"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></g><path d="M20 1.6v4.8M17.6 4h4.8"></path></svg></button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- WORDMARK -->
+<section class="wordmark-section">
+<span class="wordmark-text">Hanami Press</span>
+</section>
+<!-- FOOTER -->
+<footer class="site-footer">
+<div class="footer-left">
+<nav class="footer-legal">
+<a href="/en/cookie-policy.html">Cookie</a>
+<a href="/en/privacy.html">Privacy</a>
+<a href="/en/termini.html">Terms</a>
+</nav>
+<span class="footer-copy">Hanami Press, 2026</span>
+</div>
+<a aria-label="Instagram" class="footer-instagram" href="https://www.instagram.com/hanami.press" rel="noopener" target="_blank">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+<rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+<circle cx="12" cy="12" r="4"></circle>
+<circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle>
+</svg>
+</a>
+</footer>
+<script src="/cart.js"></script>
+<script src="/search.js"></script>
+<script src="/wordmark.js"></script>
+<script src="/cookie-consent.js"></script>
+</body>
+</html>

@@ -84,7 +84,7 @@ function syncShippingOptions(cart) {
     if (!option) {
       const opt = document.createElement('option');
       opt.value = 'hand';
-      opt.textContent = 'Consegna a mano';
+      opt.textContent = t('Consegna a mano');
       select.appendChild(opt);
     }
   } else if (option) {
@@ -153,7 +153,7 @@ function renderCart() {
           <button class="qty-btn" onclick="updateQuantity('${item.name}', 1)">+</button>
         </div>
       </div>
-      <button class="cart-item-remove" onclick="removeFromCart('${item.name}')" aria-label="Rimuovi">×</button>
+      <button class="cart-item-remove" onclick="removeFromCart('${item.name}')" aria-label="${t('Rimuovi')}">×</button>
     </div>
   `).join('');
 
@@ -209,7 +209,7 @@ async function goToCheckout() {
   const checkoutBtn = document.getElementById('cart-checkout-btn');
   if (checkoutBtn) {
     checkoutBtn.disabled = true;
-    checkoutBtn.textContent = 'Caricamento...';
+    checkoutBtn.textContent = t('Caricamento...');
   }
 
   try {
@@ -221,7 +221,8 @@ async function goToCheckout() {
       body: JSON.stringify({
         items: cart,
         shipping: shipping,
-        zone: zone
+        zone: zone,
+        lang: document.documentElement.lang || 'it'
       })
     });
 
@@ -234,10 +235,10 @@ async function goToCheckout() {
     }
   } catch (err) {
     console.error('Errore checkout:', err);
-    alert('Si è verificato un errore. Riprova più tardi.');
+    alert(t('Si è verificato un errore. Riprova più tardi.'));
     if (checkoutBtn) {
       checkoutBtn.disabled = false;
-      checkoutBtn.textContent = 'Vai al pagamento';
+      checkoutBtn.textContent = t('Vai al pagamento');
     }
   }
 }

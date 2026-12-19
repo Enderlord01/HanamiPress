@@ -50,7 +50,7 @@
     btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>';
     function label() {
       var dark = root.getAttribute('data-theme') === 'dark';
-      btn.setAttribute('aria-label', dark ? 'Passa al colore crema' : 'Passa al colore scuro');
+      btn.setAttribute('aria-label', t(dark ? 'Passa al colore crema' : 'Passa al colore scuro'));
       btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
     }
     label();
