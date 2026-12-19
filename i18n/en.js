@@ -1,0 +1,28 @@
+/* Generato da tools/build_lang.py: non modificare a mano */
+window.HANAMI_T = {
+ "Consegna a mano": "Hand delivery",
+ "Rimuovi": "Remove",
+ "Caricamento...": "Loading...",
+ "Si è verificato un errore. Riprova più tardi.": "Something went wrong. Please try again later.",
+ "Vai al pagamento": "Go to checkout",
+ "Cerca…": "Search…",
+ "Cerca nel sito": "Search the site",
+ "Chiudi ricerca": "Close search",
+ "Nessun risultato": "No results",
+ "Vai alla foto": "Go to photo",
+ "Passa al colore crema": "Switch to the cream color",
+ "Passa al colore scuro": "Switch to the dark color",
+ "Usiamo cookie tecnici necessari al funzionamento del sito e cookie di servizi esterni (Stripe, PayPal, Google Fonts) per offrirti un'esperienza migliore.": "We use technical cookies necessary for the site to work and cookies from external services (Stripe, PayPal, Google Fonts) to give you a better experience.",
+ "Consulta la": "See the",
+ "per saperne di più.": "to learn more.",
+ "Rifiuta": "Decline",
+ "Accetta": "Accept",
+ "Apri profilo": "Open profile",
+ "Evento": "Event",
+ "Sito dell'evento": "Event website",
+ "Nome": "Name",
+ "Data": "Date",
+ "Città": "City",
+ "Mappa": "Map",
+ "Apri mappa": "Open map"
+};

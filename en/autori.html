@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><script src="/i18n/en.js"></script>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Authors - Hanami Press</title>
+<link href="/style.css" rel="stylesheet"/>
+<link href="/mobile.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;display=swap" rel="stylesheet"/>
+<script src="/theme.js"></script>
+
+
+
+
+<script src="/lang.js"></script>
+<link href="https://hanamipress.xyz/en/autori.html" rel="canonical"/>
+<link href="https://hanamipress.xyz/autori.html" hreflang="it" rel="alternate"/>
+<link href="https://hanamipress.xyz/en/autori.html" hreflang="en" rel="alternate"/>
+<link href="https://hanamipress.xyz/autori.html" hreflang="x-default" rel="alternate"/>
+</head>
+<body>
+<!-- HEADER -->
+<header class="site-header">
+<a class="site-logo" href="/en/">Hanami Press</a>
+<nav class="site-nav">
+<a href="/en/catalogo.html">Catalog</a>
+<a href="/en/zine.html">Zine</a>
+<a href="/en/stampe.html">Prints</a>
+<a href="/en/eventi.html">Events</a>
+<a href="/en/autori.html">Authors</a>
+<a href="/en/contatti.html">Contact</a>
+</nav>
+<!-- CERCA -->
+<button aria-expanded="false" aria-label="Search" class="search-trigger" id="search-trigger">
+<svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5L21 21"></path></svg>
+</button>
+<!-- CARRELLO -->
+<button aria-label="Open cart" class="cart-trigger" id="cart-trigger">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+<circle cx="9" cy="21" r="1"></circle>
+<circle cx="20" cy="21" r="1"></circle>
+<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+</svg>
+<span class="cart-count" id="cart-count">0</span>
+</button>
+<button aria-label="Menu" class="nav-hamburger" onclick="this.classList.toggle('is-open'); document.getElementById('nav-mobile').classList.toggle('is-open')">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</header>
+<nav class="nav-mobile" id="nav-mobile">
+<a href="/en/catalogo.html">Catalog</a>
+<a href="/en/zine.html">Zine</a>
+<a href="/en/stampe.html">Prints</a>
+<a href="/en/eventi.html">Events</a>
+<a href="/en/autori.html">Authors</a>
+<a href="/en/contatti.html">Contact</a>
+</nav>
+<!-- PANNELLO CARRELLO -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-panel" id="cart-panel">
+<div class="cart-panel-header">
+<span class="cart-panel-title">Cart</span>
+<button aria-label="Close cart" class="cart-close" id="cart-close">×</button>
+</div>
+<div class="cart-empty" id="cart-empty">
+<span>Your cart is empty</span>
+</div>
+<div class="cart-items" id="cart-items"></div>
+<div class="cart-footer" id="cart-footer" style="display: none;">
+<div class="cart-zone-select">
+<label class="cart-zone-label" for="cart-zone">Shipping</label>
+<select class="cart-zone-dropdown" id="cart-zone">
+<option value="italy">Italy</option>
+<option value="eu">European Union</option>
+<option value="world">Rest of the world</option>
+</select>
+</div>
+<div class="cart-totals">
+<div class="cart-totals-row">
+<span>Subtotal</span>
+<span id="cart-subtotal">€0.00</span>
+</div>
+<div class="cart-totals-row">
+<span>Shipping</span>
+<span id="cart-shipping">€0.00</span>
+</div>
+<div class="cart-totals-row cart-totals-row--total">
+<span>Total</span>
+<span id="cart-total">€0.00</span>
+</div>
+</div>
+<button class="cart-checkout-btn" id="cart-checkout-btn">Go to checkout</button>
+</div>
+</aside>
+<!-- TICKER -->
+<div class="ticker-section">
+<div class="ticker-track">
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+<span>Zine</span>
+<span class="ticker-dot">·</span>
+<span>Prints</span>
+<span class="ticker-dot">·</span>
+<span>Crochet</span>
+<span class="ticker-dot">·</span>
+<span>Pins</span>
+<span class="ticker-dot">·</span>
+</div>
+</div>
+<!-- AUTHOR HIGHLIGHT -->
+<div class="products-header">
+<span>Authors</span>
+</div>
+<section class="about-section">
+<div class="about-inner">
+<div class="about-content">
+<div class="about-text-col">
+<p class="about-label">Alice Savini</p>
+<p class="about-text">Alice Savini was born in Rimini in 1987. She is currently continuing her artistic training at the Academy of Fine Arts in Bologna, on the two-year course in illustration for publishing. She likes to explore the pairing of poetry and illustration and to tell "quirky" stories, working above all on the sensory side. Her drawings are deliberately tactile and material.
+                            </p>
+<a aria-label="Instagram of Alice Savini" class="author-instagram" href="https://www.instagram.com/savinialice" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+</div>
+<div class="about-image-col">
+<img alt="Irene Bella" src="/img/autori/alicesavini_01.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<section class="about-section about-section--reversed">
+<div class="about-inner">
+<div class="about-content">
+<div class="about-text-col">
+<p class="about-label">Chiara Simoni</p>
+<p class="about-text">Chiara Simoni (Bologna, 1999) is an illustrator specialising in children's publishing. After high school she continued her studies at the Academy of Fine Arts in Bologna with the three-year course in Comics and Illustration, then the two-year course in Illustration for publishing. She develops projects dealing with social themes linked to diversity and inclusion, and works with both traditional and digital techniques.
+                            </p>
+<a aria-label="Instagram of Chiara Simoni" class="author-instagram" href="https://www.instagram.com/_chiara.simoni_" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+</div>
+<div class="about-image-col">
+<img alt="Irene Bella" src="/img/autori/chiarasimoni_01.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<section class="about-section">
+<div class="about-inner">
+<div class="about-content">
+<div class="about-text-col">
+<p class="about-label">Deth P. Sun</p>
+<p class="about-text">Deth P. Sun is an artist of Cambodian origin who grew up in Southern California. After working for many years in the San Francisco Bay Area, he moved to Fort Bragg, a small town in Northern California, where he continues to devote himself to art full time.
+                            </p>
+<a aria-label="Instagram of Deth P. Sun" class="author-instagram" href="https://www.instagram.com/dethpsun" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+</div>
+<div class="about-image-col">
+<img alt="Irene Bella" src="/img/autori/dethpsun_01.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<section class="about-section about-section--reversed">
+<div class="about-inner">
+<div class="about-content">
+<div class="about-text-col">
+<p class="about-label">Irene Bella</p>
+<p class="about-text">Irene Bella, known on social media as "piadinaformaggio", is an emerging cartoonist and illustrator born in Acireale (CT) in 2001. She graduated from the Academy of Fine Arts in Catania and takes part in several group exhibitions and self-publishing markets of the Catania underground scene.
+                            </p>
+<a aria-label="Instagram of Irene Bella" class="author-instagram" href="https://www.instagram.com/piadinaformaggio" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+</div>
+<div class="about-image-col">
+<img alt="Irene Bella" src="/img/autori/irenebella_02.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<section class="about-section">
+<div class="about-inner">
+<div class="about-content">
+<div class="about-text-col">
+<p class="about-label">Losergod</p>
+<p class="about-text">Losergod, alias of Livia, is an independent artist studying at the Academy of Fine Arts in Florence. With a distinctive nostalgic vein, clumsy, strange little monsters intertwine with old photographs, and the digital meets the light of the real world. Through her funny creatures she tries to keep her childlike wonder alive.
+                            </p>
+<a aria-label="Instagram of Losergod" class="author-instagram" href="https://www.instagram.com/l0sergod" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+</div>
+<div class="about-image-col">
+<img alt="Irene Bella" src="/img/autori/l0sergod_01.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<section class="about-section about-section--reversed">
+<div class="about-inner">
+<div class="about-content">
+<div class="about-text-col">
+<p class="about-label">Martina Lupo</p>
+<p class="about-text">Martina was born in Bologna in 1999. She is passionate about art in all its forms and enjoys drawing and crochet.
+                            </p>
+<a aria-label="Instagram of Martina Lupo" class="author-instagram" href="https://www.instagram.com/marti_rty" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+</div>
+<div class="about-image-col">
+<img alt="Martina Lupo" src="/img/autori/martinalupo_01.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<section class="about-section">
+<div class="about-inner">
+<div class="about-content">
+<div class="about-text-col">
+<p class="about-label">Ma Shuai</p>
+<p class="about-text">Ma Shuai is an illustrator born in Guangzhou, China, who lives and works in Bologna. Her work explores emotions, relationships and everyday life through an intimate, ironic and delicate imagery. Her illustrations turn small moments and feelings into visual stories suspended between reality and the absurd.
+                            </p>
+<a aria-label="Instagram of Shuai Ma" class="author-instagram" href="https://www.instagram.com/shuaiii.maaa" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+</div>
+<div class="about-image-col">
+<img alt="Shuai Ma" src="/img/autori/shuai_01.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<section class="about-section about-section--reversed">
+<div class="about-inner">
+<div class="about-content">
+<div class="about-text-col">
+<p class="about-label">Vic Annibalini</p>
+<p class="about-text">Born and raised in Pesaro, in the Marche region. After attending the art high school in his hometown, he graduated from the three-year course in Comics and Illustration at the Academy of Fine Arts in Bologna, where he is currently continuing with the two-year master's course in Illustration for publishing. In 2023 he founded Hanami Press. He likes kittens.
+                            </p>
+<a aria-label="Instagram of Vic Annibalini" class="author-instagram" href="https://www.instagram.com/victor_annibalini" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle></svg></a>
+</div>
+<div class="about-image-col">
+<img alt="Victor Annibalini" src="/img/autori/vic_01.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- WORDMARK -->
+<section class="wordmark-section">
+<span class="wordmark-text">Hanami Press</span>
+</section>
+<!-- FOOTER -->
+<footer class="site-footer">
+<div class="footer-left">
+<nav class="footer-legal">
+<a href="/en/cookie-policy.html">Cookie</a>
+<a href="/en/privacy.html">Privacy</a>
+<a href="/en/termini.html">Terms</a>
+</nav>
+<span class="footer-copy">Hanami Press, 2026</span>
+</div>
+<a aria-label="Instagram" class="footer-instagram" href="https://www.instagram.com/hanami.press" rel="noopener" target="_blank">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22" xmlns="http://www.w3.org/2000/svg">
+<rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+<circle cx="12" cy="12" r="4"></circle>
+<circle cx="17.5" cy="6.5" fill="currentColor" r="1" stroke="none"></circle>
+</svg>
+</a>
+</footer>
+<button aria-label="Back to top" class="back-to-top" id="back-to-top">
+<svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<line x1="12" x2="12" y1="19" y2="5"></line>
+<polyline points="5 12 12 5 19 12"></polyline>
+</svg>
+</button>
+<script>
+    const backToTopBtn = document.getElementById('back-to-top');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        backToTopBtn.classList.add('is-visible');
+      } else {
+        backToTopBtn.classList.remove('is-visible');
+      }
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+<script src="/cart.js"></script>
+<script src="/search.js"></script>
+<script src="/cookie-consent.js"></script>
+<script src="/wordmark.js"></script>
+</body>
+</html>

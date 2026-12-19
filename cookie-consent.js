@@ -12,6 +12,7 @@
   function setConsent(value) {
     localStorage.setItem(CONSENT_KEY, value);
     hideBanner();
+    document.dispatchEvent(new Event('hanami:consent'));
   }
 
   function hideBanner() {
@@ -25,12 +26,12 @@
     banner.className = 'cookie-banner';
     banner.innerHTML = `
       <p class="cookie-banner-text">
-        Usiamo cookie tecnici necessari al funzionamento del sito e cookie di servizi esterni (Stripe, PayPal, Google Fonts) per offrirti un'esperienza migliore.
-        Consulta la <a href="/cookie-policy.html">Cookie Policy</a> per saperne di più.
+        ${t("Usiamo cookie tecnici necessari al funzionamento del sito e cookie di servizi esterni (Stripe, PayPal, Google Fonts) per offrirti un'esperienza migliore.")}
+        ${t('Consulta la')} <a href="${langHref('/cookie-policy.html')}">Cookie Policy</a> ${t('per saperne di più.')}
       </p>
       <div class="cookie-banner-actions">
-        <button id="cookie-decline" class="cookie-banner-btn cookie-banner-btn--outline">Rifiuta</button>
-        <button id="cookie-accept" class="cookie-banner-btn cookie-banner-btn--filled">Accetta</button>
+        <button id="cookie-decline" class="cookie-banner-btn cookie-banner-btn--outline">${t('Rifiuta')}</button>
+        <button id="cookie-accept" class="cookie-banner-btn cookie-banner-btn--filled">${t('Accetta')}</button>
       </div>
     `;
     document.body.appendChild(banner);
