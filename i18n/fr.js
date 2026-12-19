@@ -1,0 +1,28 @@
+/* Generato da tools/build_lang.py: non modificare a mano */
+window.HANAMI_T = {
+ "Consegna a mano": "Remise en main propre",
+ "Rimuovi": "Retirer",
+ "Caricamento...": "Chargement...",
+ "Si è verificato un errore. Riprova più tardi.": "Une erreur est survenue. Veuillez réessayer plus tard.",
+ "Vai al pagamento": "Passer au paiement",
+ "Cerca…": "Rechercher…",
+ "Cerca nel sito": "Rechercher sur le site",
+ "Chiudi ricerca": "Fermer la recherche",
+ "Nessun risultato": "Aucun résultat",
+ "Vai alla foto": "Aller à la photo",
+ "Passa al colore crema": "Passer à la couleur crème",
+ "Passa al colore scuro": "Passer à la couleur sombre",
+ "Usiamo cookie tecnici necessari al funzionamento del sito e cookie di servizi esterni (Stripe, PayPal, Google Fonts) per offrirti un'esperienza migliore.": "Nous utilisons des cookies techniques nécessaires au fonctionnement du site et des cookies de services externes (Stripe, PayPal, Google Fonts) pour vous offrir une meilleure expérience.",
+ "Consulta la": "Consultez la",
+ "per saperne di più.": "pour en savoir plus.",
+ "Rifiuta": "Refuser",
+ "Accetta": "Accepter",
+ "Apri profilo": "Ouvrir le profil",
+ "Evento": "Événement",
+ "Sito dell'evento": "Site de l'événement",
+ "Nome": "Nom",
+ "Data": "Date",
+ "Città": "Ville",
+ "Mappa": "Carte",
+ "Apri mappa": "Ouvrir la carte"
+};

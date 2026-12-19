@@ -8,9 +8,8 @@
 (function () {
   'use strict';
   var KEY = 'hanami_lang';
-  var LANGS = { it: 'Italiano', en: 'English' };
+  var LANGS = { it: 'Italiano', en: 'English', fr: 'Français' };
   var here = (document.documentElement.lang || 'it').toLowerCase();
-  var OTHER = here === 'it' ? 'en' : 'it';
 
   window.HANAMI_LANG = here;
   window.t = function (s) {
@@ -20,9 +19,12 @@
 
   var MONTHS_EN = { gennaio: 'January', febbraio: 'February', marzo: 'March', aprile: 'April', maggio: 'May', giugno: 'June',
     luglio: 'July', agosto: 'August', settembre: 'September', ottobre: 'October', novembre: 'November', dicembre: 'December' };
+  var MONTHS_FR = { gennaio: 'janvier', febbraio: 'février', marzo: 'mars', aprile: 'avril', maggio: 'mai', giugno: 'juin',
+    luglio: 'juillet', agosto: 'août', settembre: 'septembre', ottobre: 'octobre', novembre: 'novembre', dicembre: 'décembre' };
   window.tDate = function (s) {
-    if (here !== 'en') return s;
-    return String(s).replace(/[A-Za-zÀ-ÿ]+/g, function (w) { return MONTHS_EN[w.toLowerCase()] || w; });
+    var months = here === 'en' ? MONTHS_EN : here === 'fr' ? MONTHS_FR : null;
+    if (!months) return s;
+    return String(s).replace(/[A-Za-zÀ-ÿ]+/g, function (w) { return months[w.toLowerCase()] || w; });
   };
 
   function prefix(lang) { return lang === 'it' ? '' : '/' + lang; }
@@ -36,7 +38,7 @@
   // stessa pagina nell'altra lingua
   function urlFor(lang) {
     var p = location.pathname;
-    var m = p.match(/^\/(en)(\/.*)?$/);
+    var m = p.match(/^\/(en|fr)(\/.*)?$/);
     var base = m ? (m[2] || '/') : p;          // percorso senza prefisso lingua
     if (base === '/index.html') base = '/';
     var out = lang === 'it' ? base : '/' + lang + (base === '/' ? '/' : base);
@@ -46,10 +48,10 @@
   function getPref() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function setPref(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
-  // lingua del browser: italiano -> it, tutto il resto -> en
+  // lingua del browser: italiano -> it, francese -> fr, tutto il resto -> en
   function browserLang() {
     var l = ((navigator.languages && navigator.languages[0]) || navigator.language || 'it').toLowerCase();
-    return l.indexOf('it') === 0 ? 'it' : 'en';
+    return l.indexOf('it') === 0 ? 'it' : l.indexOf('fr') === 0 ? 'fr' : 'en';
   }
 
   // scelta gia' fatta in passato: se la pagina e' nell'altra lingua, ci si porta nella lingua scelta
@@ -59,22 +61,27 @@
     return;
   }
 
+  // nel footer: un link per ogni altra lingua
   function footerLink() {
     var box = document.querySelector('.footer-legal');
     if (!box || box.querySelector('.footer-lang')) return;
-    var a = document.createElement('a');
-    a.className = 'footer-lang';
-    a.href = urlFor(OTHER);
-    a.textContent = LANGS[OTHER];
-    a.setAttribute('hreflang', OTHER);
-    a.setAttribute('lang', OTHER);
-    a.addEventListener('click', function () { setPref(OTHER); });
-    box.appendChild(a);
+    Object.keys(LANGS).forEach(function (code) {
+      if (code === here) return;
+      var a = document.createElement('a');
+      a.className = 'footer-lang';
+      a.href = urlFor(code);
+      a.textContent = LANGS[code];
+      a.setAttribute('hreflang', code);
+      a.setAttribute('lang', code);
+      a.addEventListener('click', function () { setPref(code); });
+      box.appendChild(a);
+    });
   }
 
   var TEXT = {
     en: { q: 'Would you like to view the site in English?', yes: 'Yes, English', no: 'No, thanks' },
-    it: { q: 'Vuoi vedere il sito in italiano?', yes: 'Sì, italiano', no: 'No, grazie' }
+    it: { q: 'Vuoi vedere il sito in italiano?', yes: 'Sì, italiano', no: 'No, grazie' },
+    fr: { q: 'Souhaitez-vous voir le site en français ?', yes: 'Oui, en français', no: 'Non, merci' }
   };
 
   function showBanner() {
