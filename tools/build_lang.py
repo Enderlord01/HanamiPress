@@ -18,7 +18,7 @@ from bs4 import BeautifulSoup, NavigableString, Comment, Doctype, Declaration
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://hanamipress.xyz'
 LANGS = ['en', 'fr']
-SKIP_DIRS = {'tools', 'test0626', 'img', 'translations', 'i18n', 'en', 'node_modules'}
+SKIP_DIRS = {'tools', 'test0626', 'img', 'translations', 'i18n', 'node_modules'} | set(LANGS)
 ASSET_EXT = re.compile(r'\.(css|js|png|jpe?g|gif|webp|svg|ico|webm|mp4|woff2?|json|txt|xml)$', re.I)
 TEXT_ATTRS = ('title', 'aria-label', 'alt', 'placeholder')
 META_NAMES = {'description', 'og:title', 'og:description', 'twitter:title', 'twitter:description'}
