@@ -39,10 +39,10 @@
   document.addEventListener('visibilitychange', function () { if (!document.hidden) refresh(); });
 
   document.addEventListener('DOMContentLoaded', function () {
-    // Il tasto c'e' solo nel footer della home; le altre pagine usano la scelta salvata
+    // Il tasto c'e' solo nel footer della home (/, /en/, /fr/); le altre pagine usano la scelta salvata
     var path = location.pathname.replace(/index\.html$/, '');
     var insta = document.querySelector('.footer-instagram');
-    if (path !== '/' || !insta) return;
+    if (!/^\/((en|fr)\/)?$/.test(path) || !insta) return;
     var btn = document.createElement('button');
     btn.id = 'theme-trigger';
     btn.className = 'theme-trigger';
