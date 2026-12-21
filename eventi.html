@@ -205,25 +205,59 @@
 
   <script>
     const mercatini = [
-      { coords: [45.079388335059086, 7.698951186152351], nome: 'Suca Fest', citta: 'Torino', data: '17-18 Ottobre 2026', instagram: '', link: '' },
-      { coords: [41.9372010664445, 12.54097523527974], nome: 'Bada Festival 2026', citta: 'Roma', data: '2-3-4 Ottobre 2026', instagram: '', link: '' },
-      { coords: [44.50732203080067, 11.352828177716741], nome: 'Urca Festival 2026', citta: 'Bologna', data: '12-13 Settembre 2026', instagram: '', link: '' },
-      { coords: [43.90572842217128, 12.89835324435294], nome: 'Zoe Minimicro Festival', citta: 'Pesaro', data: '19-20-21 Giugno 2026', instagram: '', link: '' },
-      { coords: [44.491717579597115, 11.378220299163745], nome: 'PrPr Fest 2026', citta: 'Bologna', data: '23-24 Maggio 2026', instagram: '', link: '' },
-      { coords: [44.31018798925323, 12.3664519150844], nome: 'Beach Market by Incantina', citta: 'Lido Di Savio', data: '26 Aprile 2026', instagram: '', link: '' },
-      { coords: [43.85354710536593, 13.004486504677295], nome: 'Spervengul 2026', citta: 'Fano', data: '11 Aprile 2026', instagram: '', link: '' },
-      { coords: [43.97974912166839, 12.68972400349463], nome: 'Fumetti Futuri', citta: 'Misano Adriatico', data: '21 Marzo 2026', instagram: '', link: '' },
-      { coords: [43.91333209223348, 12.911590506526736], nome: 'Serpe Fest', citta: 'Pesaro', data: '14-15 Marzo 2026', instagram: '', link: '' },
-      { coords: [41.9372010664445, 12.54097523527974], nome: 'Bada Festival 2025', citta: 'Roma', data: '3-4-5 Ottobre 2025', instagram: '', link: '' },
-      { coords: [44.50732203080067, 11.352828177716741], nome: 'Urca Festival 2025', citta: 'Bologna', data: '13-14 Settembre 2025', instagram: '', link: '' },
-      { coords: [43.60004396693247, 13.49744512304513], nome: 'Brutta Kina', citta: 'Ancona', data: '12-13 Luglio 2025', instagram: '', link: '' },
-      { coords: [44.49487741711372, 11.331277716348053], nome: 'PrPr Fest 2025', citta: 'Bologna', data: '18 Maggio 2025', instagram: '', link: '' },
-      { coords: [43.85354710536593, 13.004486504677295], nome: 'Spervengul 2025', citta: 'Fano', data: '5 Aprile 2026', instagram: '', link: '' },
-      { coords: [41.9372010664445, 12.54097523527974], nome: 'Bada Festival 2024', citta: 'Roma', data: '4-5-6 Ottobre 2024', instagram: '', link: '' },
-      { coords: [44.494766933773754, 11.353468122870739], nome: 'Festa Delle Strade Strette', citta: 'Bologna', data: '21 Settembre 2024', instagram: '', link: '' },  
+      { coords: [45.079388335059086, 7.698951186152351], nome: 'Suca Fest', citta: 'Torino', data: '17-18 Ottobre 2026', instagram: '', link: '', foto: [] },
+      { coords: [41.9372010664445, 12.54097523527974], nome: 'Bada Festival 2026', citta: 'Roma', data: '2-3-4 Ottobre 2026', instagram: '', link: '', foto: [] },
+      { coords: [44.50732203080067, 11.352828177716741], nome: 'Urca Festival 2026', citta: 'Bologna', data: '12-13 Settembre 2026', instagram: '', link: '', foto: [] },
+      { coords: [43.90572842217128, 12.89835324435294], nome: 'Zoe Minimicro Festival', citta: 'Pesaro', data: '19-20-21 Giugno 2026', instagram: '', link: '', foto: [] },
+      { coords: [44.491717579597115, 11.378220299163745], nome: 'PrPr Fest 2026', citta: 'Bologna', data: '23-24 Maggio 2026', instagram: '', link: '', foto: [] },
+      { coords: [44.31018798925323, 12.3664519150844], nome: 'Beach Market by Incantina', citta: 'Lido Di Savio', data: '26 Aprile 2026', instagram: '', link: '', foto: [] },
+      { coords: [43.85354710536593, 13.004486504677295], nome: 'Spervengul 2026', citta: 'Fano', data: '11 Aprile 2026', instagram: '', link: '', foto: [] },
+      { coords: [43.97974912166839, 12.68972400349463], nome: 'Fumetti Futuri', citta: 'Misano Adriatico', data: '21 Marzo 2026', instagram: '', link: '', foto: [] },
+      { coords: [43.91333209223348, 12.911590506526736], nome: 'Serpe Fest', citta: 'Pesaro', data: '14-15 Marzo 2026', instagram: '', link: '', foto: [] },
+      { coords: [41.9372010664445, 12.54097523527974], nome: 'Bada Festival 2025', citta: 'Roma', data: '3-4-5 Ottobre 2025', instagram: '', link: '', foto: [] },
+      { coords: [44.50732203080067, 11.352828177716741], nome: 'Urca Festival 2025', citta: 'Bologna', data: '13-14 Settembre 2025', instagram: '', link: '', foto: [] },
+      { coords: [43.60004396693247, 13.49744512304513], nome: 'Brutta Kina', citta: 'Ancona', data: '12-13 Luglio 2025', instagram: '', link: '', foto: [] },
+      { coords: [44.49487741711372, 11.331277716348053], nome: 'PrPr Fest 2025', citta: 'Bologna', data: '18 Maggio 2025', instagram: '', link: '', foto: [] },
+      { coords: [43.85354710536593, 13.004486504677295], nome: 'Spervengul 2025', citta: 'Fano', data: '5 Aprile 2026', instagram: '', link: '', foto: [] },
+      { coords: [41.9372010664445, 12.54097523527974], nome: 'Bada Festival 2024', citta: 'Roma', data: '4-5-6 Ottobre 2024', instagram: '', link: '', foto: [] },
+      { coords: [44.494766933773754, 11.353468122870739], nome: 'Festa Delle Strade Strette', citta: 'Bologna', data: '21 Settembre 2024', instagram: '', link: '', foto: [] },  
     ];
 
     // Tendine: stesse informazioni della mappa, numerate dal più vecchio (01) al più recente
+    // Foto del banchetto: sempre 4 posti (rapporto 10:9). Metti i file in img/eventi/foto/
+    // e scrivili nel campo foto dell'evento, es. foto: ['bada-2026-1.jpg', ...]
+    const FOTO_SLOTS = 4;
+    function fotoHtml(m) {
+      let out = '';
+      for (let k = 0; k < FOTO_SLOTS; k++) {
+        const f = (m.foto || [])[k];
+        out += f
+          ? `<div class="event-photo"><img src="/img/eventi/foto/${f}" alt="${m.nome}, ${t('foto')} ${k + 1}" loading="lazy"></div>`
+          : `<div class="event-photo event-photo--empty"></div>`;
+      }
+      return out;
+    }
+
+    // Pallini: uno per "pagina" di foto, solo dove le foto scorrono
+    function setupDots(el) {
+      const strip = el.querySelector('.event-photos');
+      const bar = el.querySelector('.event-dots');
+      function build() {
+        if (!el.open) return;
+        const n = Math.max(1, Math.round(strip.scrollWidth / strip.clientWidth));
+        bar.innerHTML = '';
+        for (let i = 0; i < n; i++) bar.appendChild(document.createElement('span')).className = 'event-dot';
+        update();
+      }
+      function update() {
+        const i = Math.round(strip.scrollLeft / strip.clientWidth);
+        [...bar.children].forEach((d, k) => d.classList.toggle('is-active', k === i));
+      }
+      strip.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', build);
+      el.addEventListener('toggle', build);
+    }
+
     const lista = document.getElementById('events-list');
     mercatini.forEach((m, i) => {
       const num = String(mercatini.length - i).padStart(3, '0');
@@ -250,8 +284,13 @@
             <dt>${t('Mappa')}</dt><dd><a href="${mapsUrl}" target="_blank" rel="noopener">${t('Apri mappa')}</a></dd>
             ${ig}
           </dl>
+        </div>
+        <div class="event-gallery">
+          <div class="event-photos">${fotoHtml(m)}</div>
+          <div class="event-dots" aria-hidden="true"></div>
         </div></div>`;
       lista.appendChild(el);
+      setupDots(el);
 
       // Apertura e chiusura morbide
       const summary = el.querySelector('summary');

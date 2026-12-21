@@ -188,6 +188,7 @@ JS = {
  'Accetta': 'Accept',
  'Apri profilo': 'Open profile',
  'Evento': 'Event',
+ 'foto': 'photo',
  "Sito dell'evento": 'Event website',
  'Nome': 'Name',
  'Data': 'Date',

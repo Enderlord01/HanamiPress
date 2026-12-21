@@ -24,5 +24,6 @@ window.HANAMI_T = {
  "Data": "Date",
  "Città": "City",
  "Mappa": "Map",
- "Apri mappa": "Open map"
+ "Apri mappa": "Open map",
+ "foto": "photo"
 };
