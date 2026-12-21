@@ -164,6 +164,9 @@ class Translator:
             if not key or not has_letters(key):
                 continue
             tr = self.lookup(key)
+            # plurale nel ticker e nei link; i tag delle card restano "Zine" (un solo pezzo)
+            if key == 'Zine' and (node.parent.name == 'a' or node.find_parent(class_=['ticker-track', 'products-header'])):
+                tr = 'Zines'
             if tr is None:
                 self.note_missing(key)
                 continue
