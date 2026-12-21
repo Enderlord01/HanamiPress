@@ -2282,3 +2282,6 @@ body:has(.nav-hamburger.is-open) .search-bar {
 .lang-btn[aria-current="true"] { background: var(--pink); color: var(--cream); }
 .footer-icons { flex-wrap: wrap; }
 .footer-legal .lang-switch { margin-left: 0.75rem; }
+
+/* Ancora autore: lascia spazio sotto l'header fisso */
+.about-section[id] { scroll-margin-top: 90px; }
