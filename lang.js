@@ -61,21 +61,28 @@
     return;
   }
 
-  // nel footer: un link per ogni altra lingua
+  // nel footer: pulsanti IT / EN / FR (accanto al tema nelle home)
   function footerLink() {
-    var box = document.querySelector('.footer-legal');
-    if (!box || box.querySelector('.footer-lang')) return;
+    if (document.querySelector('.lang-switch')) return;
+    var box = document.createElement('div');
+    box.className = 'lang-switch';
+    box.setAttribute('role', 'group');
     Object.keys(LANGS).forEach(function (code) {
-      if (code === here) return;
       var a = document.createElement('a');
-      a.className = 'footer-lang';
+      a.className = 'lang-btn';
       a.href = urlFor(code);
-      a.textContent = LANGS[code];
+      a.textContent = code.toUpperCase();
+      a.title = LANGS[code];
       a.setAttribute('hreflang', code);
       a.setAttribute('lang', code);
+      if (code === here) a.setAttribute('aria-current', 'true');
       a.addEventListener('click', function () { setPref(code); });
       box.appendChild(a);
     });
+    var theme = document.getElementById('theme-trigger');
+    var legal = document.querySelector('.footer-legal');
+    if (theme && theme.parentNode) theme.parentNode.insertBefore(box, theme.nextSibling);
+    else if (legal) legal.appendChild(box);
   }
 
   var TEXT = {
@@ -114,7 +121,7 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    footerLink();
+    setTimeout(footerLink, 0);
     // prima il banner dei cookie, poi quello della lingua
     var consent = null;
     try { consent = localStorage.getItem('hanami_cookie_consent'); } catch (e) {}
