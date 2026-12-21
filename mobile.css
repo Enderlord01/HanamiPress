@@ -92,7 +92,6 @@
     font-family: Dela Gothic One, "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-size: 1.5rem;
     font-weight: 100;
-    letter-spacing: 0.05em;
     text-transform: uppercase;
     color: var(--cream);
     padding: 1rem 1.25rem;
@@ -525,7 +524,6 @@
     font-family: Dela Gothic One, "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-size: 1.5rem;
     font-weight: 100;
-    letter-spacing: 0.05em;
     text-transform: uppercase;
     color: var(--cream);
     padding: 1rem 1.25rem;
