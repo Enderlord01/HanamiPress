@@ -80,7 +80,6 @@ img {
   font-family: Dela Gothic One, "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 1.5rem; /* = .product-name: stessa grandezza ovunque */
   font-weight: 100;
-  letter-spacing: 0.01em;
   color: var(--cream);
   justify-self: start; 
   white-space: nowrap;
@@ -100,7 +99,6 @@ img {
   font-family: Dela Gothic One;
   font-size: 1rem;
   font-weight: 500;
-  letter-spacing: 0.01em;
   text-transform: uppercase;
   color: var(--cream);
   transition: opacity 0.15s;
@@ -266,7 +264,6 @@ img {
   font-family: Dela Gothic One, "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
-  letter-spacing: 0.01em;
   text-transform: uppercase;
   color: var(--pink);
   line-height: 1.2;
@@ -277,7 +274,6 @@ img {
 .product-tag {
   font-size: 0.75rem;
   font-weight: 400;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--pink);
   border: 1px solid var(--pink);
@@ -295,7 +291,6 @@ img {
   font-weight: 800;
   color: var(--pink);
   opacity: 1;
-  letter-spacing: 0.02em;
 }
 
 .product-bottom {
@@ -310,7 +305,6 @@ img {
   font-family: Bricolage Grotesque;
   font-size: 2rem;
   font-weight: 800;
-  letter-spacing: 0.02em;
   color: var(--pink);
 }
 
@@ -318,7 +312,6 @@ img {
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--cream);
   background-color: var(--accent);
@@ -355,7 +348,6 @@ img {
 
 .view-all {
   font: inherit;
-  letter-spacing: normal;
   text-transform: none;
   color: var(--green);
   text-underline-offset: 3px;
@@ -428,7 +420,6 @@ img {
   font-weight: 800;
   line-height: 1.2;
   color: var(--pink);
-  letter-spacing: 0.01em;
   text-align: left;
 }
 
@@ -461,7 +452,6 @@ img {
 .footer-legal a {
   font-size: 0.7rem;
   font-weight: 400;
-  letter-spacing: 0.05em;
   color: var(--pink);
   opacity: 1;
   transition: opacity 0.15s;
@@ -474,7 +464,6 @@ img {
 .footer-copy {
   font-size: 1rem;
   font-weight: 400;
-  letter-spacing: 0.05em;
   color: var(--pink);
 }
 
@@ -512,7 +501,6 @@ img {
   text-transform: uppercase;
   font-size: 2rem;
   font-weight: 100;
-  letter-spacing: 0.1em;
   color: var(--pink);
 }
 
@@ -560,7 +548,6 @@ img {
   display: block;
   font-size: calc(100cqw / 10.2);
   font-weight: 700;
-  letter-spacing: -0.02em;
   text-transform: uppercase;
   line-height: 1;
   color: var(--pink);
@@ -582,7 +569,6 @@ img {
   font-size: 2rem;
   font-family: Dela Gothic One;
   font-weight: 100;
-  letter-spacing: 0.1em;
 }
 
 .newsletter-body {
@@ -597,7 +583,6 @@ img {
   font-size: 1rem;
   line-height: 1.2;
   font-weight: 400;
-  letter-spacing: 0.01em;
   text-transform: uppercase;
   color: var(--pink);
   max-width: 400px;
@@ -607,7 +592,6 @@ img {
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--cream);
   background-color: var(--pink);
@@ -650,7 +634,6 @@ img {
 .contact-label {
   font-size: 0.65rem;
   font-weight: 700;
-  letter-spacing: 0.15em;
   text-transform: uppercase;
   opacity: 1;
   margin-bottom: 0.25rem;
@@ -661,7 +644,6 @@ img {
   font-weight: 400;
   color: var(--pink);
   text-decoration: none;
-  letter-spacing: 0.01em;
 }
 
 .contact-value--muted {
@@ -724,7 +706,6 @@ img {
   font-size: 0.85rem;
   margin-bottom: 0.5rem;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
 }
 
 .popup-event {
@@ -895,7 +876,6 @@ img {
   font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.01em;
   color: var(--green);
 }
 
@@ -971,7 +951,6 @@ img {
 .cart-zone-label {
   font-size: 0.65rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--green);
   opacity: 1;
@@ -1012,7 +991,6 @@ img {
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.85rem;
   font-weight: 700;
-  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--cream);
   background-color: var(--salmon);
@@ -1066,7 +1044,6 @@ img {
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.85rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--green);
   background-color: var(--pink);
@@ -1179,7 +1156,6 @@ img {
 .legal-index-label {
   font-size: 0.65rem;
   font-weight: 700;
-  letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--pink);
   opacity: 1;
@@ -1219,7 +1195,6 @@ img {
 .legal-updated {
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--pink);
   opacity: 1;
@@ -1308,7 +1283,6 @@ img {
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--green);
   background-color: var(--pink);
@@ -1377,7 +1351,6 @@ img {
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
   text-transform: uppercase;
   padding: 0.6rem 1.1rem;
   border-radius: 8px;
@@ -1503,7 +1476,6 @@ img {
 .pp-tag {
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--pink);
   border: var(--border);
@@ -1538,7 +1510,6 @@ img {
   font-family: Bricolage Grotesque;
   font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 0.01em;
   color: var(--pink);
   opacity: 1;
   white-space: nowrap;
@@ -2033,7 +2004,6 @@ html {
   font-family: Dela Gothic One, "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 2rem;
   font-weight: 100;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--pink);
   background: none;
@@ -2148,7 +2118,6 @@ html {
   font-family: "Bricolage Grotesque", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 0.75rem; /* come il tag zine/stampa */
   font-weight: 400;
-  letter-spacing: 0.1em;
   line-height: 1;
   color: var(--pink);
   background: var(--cream);
@@ -2270,7 +2239,6 @@ body:has(.nav-hamburger.is-open) .search-bar {
 .lang-btn {
   font-family: 'Bricolage Grotesque', sans-serif;
   font-size: 0.75rem;
-  letter-spacing: 0.06em;
   line-height: 1;
   padding: 0.35rem 0.5rem;
   border: 1px solid var(--pink);
