@@ -2280,3 +2280,33 @@ body:has(.nav-hamburger.is-open) .search-bar {
 .event-photo--empty { background-color: var(--cream); }
 
 .event-dots { display: none; }
+
+/* ===========================
+   HOME — foto dei banchetti che scorrono da sole (10:9)
+   =========================== */
+.stall-section[hidden] { display: none; }
+.stall-strip { overflow: hidden; }
+.stall-track {
+  display: flex;
+  width: max-content;
+  animation: stall-scroll linear infinite;
+}
+.stall-track img {
+  display: block;
+  width: 25vw;
+  aspect-ratio: 10 / 9;
+  object-fit: cover;
+  border-right: 1px solid var(--pink);
+  box-sizing: border-box;
+}
+@keyframes stall-scroll {
+  to { transform: translateX(-50%); }
+}
+@media (hover: hover) {
+  .stall-strip:hover .stall-track { animation-play-state: paused; }
+}
+/* Chi ha ridotto le animazioni scorre a mano */
+@media (prefers-reduced-motion: reduce) {
+  .stall-strip { overflow-x: auto; }
+  .stall-track { animation: none; }
+}

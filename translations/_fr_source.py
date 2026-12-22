@@ -101,6 +101,7 @@ HTML = {
  'Totale': 'Total',
  'Tutti i banchetti': 'Tous les événements',
  'Ultimo aggiornamento: 7/9/26': 'Dernière mise à jour : 7 septembre 2026',
+ 'Dai banchetti': 'Sur nos stands',
  'Ultimo aggiornamento: 22/12/26': 'Dernière mise à jour : 22 décembre 2026',
  '— statistiche di visita (pagine viste, provenienza, tipo di dispositivo), tramite i cookie _ga. Viene attivato solo se premi “Accetta”.': '— statistiques de visite (pages vues, provenance, type d’appareil), au moyen des cookies _ga. Activé uniquement si vous appuyez sur « Accepter ».',
  '— statistiche di visita, solo con il tuo consenso': '— statistiques de visite, uniquement avec votre consentement',
