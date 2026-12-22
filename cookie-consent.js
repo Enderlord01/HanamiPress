@@ -5,9 +5,8 @@
 (function () {
   const CONSENT_KEY = 'hanami_cookie_consent_v2';
 
-  // Google Analytics 4: incolla qui l'ID di misurazione (G-XXXXXXXXXX).
-  // Finché è vuoto non viene caricato niente.
-  const GA_ID = '';
+  // Google Analytics 4: ID di misurazione.
+  const GA_ID = 'G-R63SVFS84G';
 
   // Parte solo dopo "Accetta"
   function loadAnalytics() {
