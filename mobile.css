@@ -335,6 +335,10 @@
     background: none;
   }
 
+  .pp-main::before {
+    display: none;
+  }
+
   /* La scheda "si scioglie": titolo/autore e dettagli diventano
      elementi della griglia e possono essere riordinati */
   .pp-side {

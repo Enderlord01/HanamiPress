@@ -1388,8 +1388,21 @@ img {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: start;
-  /* Sfondo crema (anche dietro le foto) + linea rosa tra le due colonne, a tutta altezza anche se la scheda e' piu' bassa */
-  background: linear-gradient(to right, var(--cream) 50%, var(--pink) 50% calc(50% + 1px), var(--cream) calc(50% + 1px));
+  position: relative;
+  background: var(--cream);
+}
+
+/* Linea tra le due colonne, a tutta altezza. Un bordo vero: la vecchia
+   striscia di gradiente da 1px può sparire con lo zoom o su alcuni schermi */
+.pp-main::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  border-left: var(--border);
+  z-index: 1;
+  pointer-events: none;
 }
 
 /* ---------- GALLERIA (desktop: colonna che scorre) ---------- */
