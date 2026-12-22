@@ -124,7 +124,7 @@
     setTimeout(footerLink, 0);
     // prima il banner dei cookie, poi quello della lingua
     var consent = null;
-    try { consent = localStorage.getItem('hanami_cookie_consent'); } catch (e) {}
+    try { consent = localStorage.getItem('hanami_cookie_consent_v2'); } catch (e) {}
     if (consent) showBanner();
     else document.addEventListener('hanami:consent', function () { setTimeout(showBanner, 400); }, { once: true });
   });
