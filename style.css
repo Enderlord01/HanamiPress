@@ -1974,10 +1974,13 @@ html {
   justify-self: end;
 }
 
-/* una colonna in piu' per la lente (desktop: header a griglia) */
+/* desktop: logo, menu, poi una colonna per ogni icona presente (niente
+   colonne vuote, che staccherebbero il carrello dal bordo) */
 @media (min-width: 1101px), (min-width: 769px) and (orientation: landscape) {
   .site-header {
-    grid-template-columns: auto 1fr auto auto auto;
+    grid-template-columns: auto 1fr;
+    grid-auto-flow: column;
+    grid-auto-columns: auto;
   }
 }
 
