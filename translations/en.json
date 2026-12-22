@@ -265,7 +265,11 @@
   "Spediamo in Italia, nell'Unione Europea e nel resto del mondo. I costi di spedizione variano in base alla destinazione e al contenuto dell'ordine, e sono mostrati chiaramente nel carrello prima del pagamento. I tempi di spedizione possono variare. Non siamo responsabili per ritardi imputabili al corriere o a eventi fuori dal nostro controllo.": "We ship to Italy, the European Union and the rest of the world. Shipping costs vary depending on the destination and the contents of the order, and are shown clearly in the cart before payment. Delivery times may vary. We are not responsible for delays caused by the courier or by events beyond our control.",
   "Tutte le zine, stampe e opere vendute": "All zines, prints and works sold on this site are protected by copyright. Purchasing a product does not transfer any right of reproduction, distribution or commercial exploitation of the work, which remain with the author and Hanami Press.",
   "Utilizziamo i tuoi dati esclusivamente": "We use your data exclusively to: fulfil your order and handle shipping, respond to your requests, and meet tax and accounting obligations. We do not sell or pass on your data to third parties for marketing purposes.",
-  "entro il termine indicato": "within the stated period. Return shipping costs are borne by the customer, unless otherwise specified. The refund will be made within 14 days of receiving the returned product, using the same payment method used for the purchase."
+  "entro il termine indicato": "within the stated period. Return shipping costs are borne by the customer, unless otherwise specified. The refund will be made within 14 days of receiving the returned product, using the same payment method used for the purchase.",
+  "Google Analytics": "Google Analytics",
+  "Ultimo aggiornamento: 22/12/26": "Last updated: 22 December 2026",
+  "— statistiche di visita (pagine viste, provenienza, tipo di dispositivo), tramite i cookie _ga. Viene attivato solo se premi “Accetta”.": "— visit statistics (pages viewed, traffic source, device type), using the _ga cookies. It is only activated if you press “Accept”.",
+  "— statistiche di visita, solo con il tuo consenso": "— visit statistics, only with your consent"
  },
  "js": {
   "Consegna a mano": "Hand delivery",
@@ -293,6 +297,7 @@
   "Città": "City",
   "Mappa": "Map",
   "Apri mappa": "Open map",
-  "foto": "photo"
+  "foto": "photo",
+  "Usiamo cookie tecnici necessari al funzionamento del sito, cookie di servizi esterni (Stripe, PayPal, Google Fonts) e, solo se accetti, Google Analytics per le statistiche di visita.": "We use technical cookies necessary for the site to work, cookies from external services (Stripe, PayPal, Google Fonts) and, only if you accept, Google Analytics for visit statistics."
  }
 }

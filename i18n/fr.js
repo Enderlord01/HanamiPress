@@ -25,5 +25,6 @@ window.HANAMI_T = {
  "Città": "Ville",
  "Mappa": "Carte",
  "Apri mappa": "Ouvrir la carte",
- "foto": "photo"
+ "foto": "photo",
+ "Usiamo cookie tecnici necessari al funzionamento del sito, cookie di servizi esterni (Stripe, PayPal, Google Fonts) e, solo se accetti, Google Analytics per le statistiche di visita.": "Nous utilisons des cookies techniques nécessaires au fonctionnement du site, des cookies de services externes (Stripe, PayPal, Google Fonts) et, uniquement si vous acceptez, Google Analytics pour les statistiques de visite."
 };

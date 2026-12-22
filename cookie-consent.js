@@ -3,7 +3,34 @@
    =========================== */
 
 (function () {
-  const CONSENT_KEY = 'hanami_cookie_consent';
+  const CONSENT_KEY = 'hanami_cookie_consent_v2';
+
+  // Google Analytics 4: ID di misurazione.
+  const GA_ID = 'G-R63SVFS84G';
+
+  // Parte solo dopo "Accetta"
+  function loadAnalytics() {
+    if (!GA_ID || window.gtag) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+  }
+
+  // Senza consenso, cancella eventuali cookie di Analytics rimasti
+  function clearAnalyticsCookies() {
+    document.cookie.split(';').forEach((c) => {
+      const name = c.split('=')[0].trim();
+      if (!name.startsWith('_ga')) return;
+      const past = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+      document.cookie = past;
+      document.cookie = past + '; domain=.' + location.hostname.replace(/^www\./, '');
+    });
+  }
 
   function getConsent() {
     return localStorage.getItem(CONSENT_KEY);
@@ -12,6 +39,7 @@
   function setConsent(value) {
     localStorage.setItem(CONSENT_KEY, value);
     hideBanner();
+    if (value === 'accepted') loadAnalytics();
     document.dispatchEvent(new Event('hanami:consent'));
   }
 
@@ -26,7 +54,7 @@
     banner.className = 'cookie-banner';
     banner.innerHTML = `
       <p class="cookie-banner-text">
-        ${t("Usiamo cookie tecnici necessari al funzionamento del sito e cookie di servizi esterni (Stripe, PayPal, Google Fonts) per offrirti un'esperienza migliore.")}
+        ${t("Usiamo cookie tecnici necessari al funzionamento del sito, cookie di servizi esterni (Stripe, PayPal, Google Fonts) e, solo se accetti, Google Analytics per le statistiche di visita.")}
         ${t('Consulta la')} <a href="${langHref('/cookie-policy.html')}">Cookie Policy</a> ${t('per saperne di più.')}
       </p>
       <div class="cookie-banner-actions">
@@ -43,6 +71,11 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    if (getConsent() === 'accepted') {
+      loadAnalytics();
+      return;
+    }
+    clearAnalyticsCookies();
     if (!getConsent()) {
       createBanner();
     }
