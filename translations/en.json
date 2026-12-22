@@ -152,8 +152,8 @@
   "Prodotti danneggiati o difettosi": "Damaged or defective products",
   "Prodotti e prezzi": "Products and prices",
   "Proprietà intellettuale": "Intellectual property",
-  "Prossimo banchetto": "Next market stall",
-  "Prossimo banchetto: 20 Dicembre - Mombaroccio (Pesaro) - Dalle 15:30 alle 19:30": "Next market stall: 20 December - Mombaroccio (Pesaro) - From 3:30 pm to 7:30 pm",
+  "Prossimo banchetto": "Next market",
+  "Prossimo banchetto: 20 Dicembre - Mombaroccio (Pesaro) - Dalle 15:30 alle 19:30": "Next market",
   "Punto metallico": "Saddle stitch",
   "Quali dati raccogliamo": "What data we collect",
   "RIMANI AGGIORNATO": "STAY UPDATED",
@@ -269,7 +269,10 @@
   "Google Analytics": "Google Analytics",
   "Ultimo aggiornamento: 22/12/26": "Last updated: 22 December 2026",
   "— statistiche di visita (pagine viste, provenienza, tipo di dispositivo), tramite i cookie _ga. Viene attivato solo se premi “Accetta”.": "— visit statistics (pages viewed, traffic source, device type), using the _ga cookies. It is only activated if you press “Accept”.",
-  "— statistiche di visita, solo con il tuo consenso": "— visit statistics, only with your consent"
+  "— statistiche di visita, solo con il tuo consenso": "— visit statistics, only with your consent",
+  "Dai banchetti": "From the markets",
+  "Buone feste da Hanami Press!": "Happy holidays from Hanami Press!",
+  "Buone feste": "Happy holidays"
  },
  "js": {
   "Consegna a mano": "Hand delivery",

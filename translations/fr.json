@@ -153,7 +153,7 @@
   "Prodotti e prezzi": "Produits et prix",
   "Proprietà intellettuale": "Propriété intellectuelle",
   "Prossimo banchetto": "Prochain stand",
-  "Prossimo banchetto: 20 Dicembre - Mombaroccio (Pesaro) - Dalle 15:30 alle 19:30": "Prochain stand : 20 décembre - Mombaroccio (Pesaro) - De 15h30 à 19h30",
+  "Prossimo banchetto: 20 Dicembre - Mombaroccio (Pesaro) - Dalle 15:30 alle 19:30": "Prochain stand",
   "Punto metallico": "Agrafé",
   "Quali dati raccogliamo": "Quelles données nous collectons",
   "RIMANI AGGIORNATO": "RESTEZ INFORMÉ",
@@ -269,7 +269,10 @@
   "Google Analytics": "Google Analytics",
   "Ultimo aggiornamento: 22/12/26": "Dernière mise à jour : 22 décembre 2026",
   "— statistiche di visita (pagine viste, provenienza, tipo di dispositivo), tramite i cookie _ga. Viene attivato solo se premi “Accetta”.": "— statistiques de visite (pages vues, provenance, type d’appareil), au moyen des cookies _ga. Activé uniquement si vous appuyez sur « Accepter ».",
-  "— statistiche di visita, solo con il tuo consenso": "— statistiques de visite, uniquement avec votre consentement"
+  "— statistiche di visita, solo con il tuo consenso": "— statistiques de visite, uniquement avec votre consentement",
+  "Dai banchetti": "Sur nos stands",
+  "Buone feste da Hanami Press!": "Joyeuses fêtes de la part d’Hanami Press !",
+  "Buone feste": "Joyeuses fêtes"
  },
  "js": {
   "Consegna a mano": "Remise en main propre",

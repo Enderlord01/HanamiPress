@@ -829,3 +829,11 @@
 @media (max-width: 599px) {
   .event-photo { flex-basis: 100%; border-right: none; }
 }
+
+/* Foto dei banchetti in home: più grandi su iPad e telefono */
+@media (max-width: 1100px) {
+  .stall-track img { width: 42vw; }
+}
+@media (max-width: 599px) {
+  .stall-track img { width: 72vw; }
+}
