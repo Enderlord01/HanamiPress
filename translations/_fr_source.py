@@ -37,6 +37,7 @@ HTML = {
  'Dati raccolti': 'Données collectées',
  'Diritto di recesso': 'Droit de rétractation',
  'Esaurito': 'Épuisé',
+ 'Banchetti': 'Marchés',
  'Eventi': 'Événements',
  'Eventi — Hanami Press': 'Événements — Hanami Press',
  'Filo': 'Cousu au fil',

@@ -46,6 +46,7 @@ HTML = {
  'Dati raccolti': 'Data collected',
  'Diritto di recesso': 'Right of withdrawal',
  'Esaurito': 'Sold out',
+ 'Banchetti': 'Markets',
  'Eventi': 'Events',
  'Eventi — Hanami Press': 'Events — Hanami Press',
  'Filo': 'Thread-sewn',
