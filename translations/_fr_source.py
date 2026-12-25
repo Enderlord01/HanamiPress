@@ -39,7 +39,7 @@ HTML = {
  'Esaurito': 'Épuisé',
  'Banchetti': 'Marchés',
  'Eventi': 'Événements',
- 'Eventi — Hanami Press': 'Événements — Hanami Press',
+ 'Banchetti — Hanami Press': 'Marchés — Hanami Press',
  'Filo': 'Cousu au fil',
  'Formato': 'Format',
  'Galleria': 'Galerie',
