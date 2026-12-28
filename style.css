@@ -2324,3 +2324,25 @@ body:has(.nav-hamburger.is-open) .search-bar {
 /* Due autori: sottolineati i nomi, non il "+" */
 span.pp-author { text-decoration: none; }
 span.pp-author a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ===========================
+   HOME — NOVITÀ: immagine (1/4, come una card) + titolo e descrizione (3/4)
+   =========================== */
+.novita {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+}
+.novita-media { display: block; align-self: start; }
+.novita-text {
+  grid-column: 2 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-left: var(--border);
+}
+@media (hover: hover) and (min-width: 1101px) {
+  .novita-media:hover .img-default { opacity: 0; }
+  .novita-media:hover .img-hover { opacity: 1; }
+}
