@@ -109,7 +109,7 @@ HTML = {
  'Chiara': 'Chiara',
  'Novità': 'Nouveautés',
  'Vai al prodotto →': 'Voir le produit →',
- 'Shiro': 'Shiro',
+ 'Shiro si è perso': 'Shiro si è perso',
  'Dai banchetti': 'Sur nos stands',
  'Ultimo aggiornamento: 22/12/26': 'Dernière mise à jour : 22 décembre 2026',
  '— statistiche di visita (pagine viste, provenienza, tipo di dispositivo), tramite i cookie _ga. Viene attivato solo se premi “Accetta”.': '— statistiques de visite (pages vues, provenance, type d’appareil), au moyen des cookies _ga. Activé uniquement si vous appuyez sur « Accepter ».',
