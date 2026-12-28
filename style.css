@@ -2346,3 +2346,6 @@ span.pp-author a { color: inherit; text-decoration: underline; text-underline-of
   .novita-media:hover .img-default { opacity: 0; }
   .novita-media:hover .img-hover { opacity: 1; }
 }
+
+/* Novità: titolo grande il doppio di quello delle pagine prodotto */
+.novita-text .pp-title { font-size: 4rem; }

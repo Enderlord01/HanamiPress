@@ -851,3 +851,9 @@
     padding: 1.25rem;
   }
 }
+
+/* Novità: doppio anche su iPad e telefono (sui telefoni stretti si
+   adatta alla larghezza per non spezzare le parole) */
+@media (max-width: 768px), (min-width: 600px) and (max-width: 1100px) and (orientation: portrait) {
+  .novita-text .pp-title { font-size: min(3rem, 10.5vw); overflow-wrap: break-word; }
+}
