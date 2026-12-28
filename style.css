@@ -2310,3 +2310,17 @@ body:has(.nav-hamburger.is-open) .search-bar {
   .stall-strip { overflow-x: auto; }
   .stall-track { animation: none; }
 }
+
+/* Nome autore cliccabile (nelle card sta sopra il link che copre tutta la card) */
+.product-author a {
+  position: relative;
+  z-index: 2;
+  color: inherit;
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .product-author a:hover { text-decoration: underline; text-underline-offset: 3px; }
+}
+/* Due autori: sottolineati i nomi, non il "+" */
+span.pp-author { text-decoration: none; }
+span.pp-author a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
