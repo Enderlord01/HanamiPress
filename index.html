@@ -152,16 +152,28 @@
     </div>
   </div>
 
-  <!-- CAROSELLO (parallasse) -->
-  <section class="hc-section" aria-label="Galleria">
-    <div class="hc-track">
-      <div class="hc-slide"><img src="/img/hanami_01.jpg" alt="" loading="lazy" /></div>
-      <div class="hc-slide"><img src="/img/parallax-landing.jpg" alt="" loading="lazy" /></div>
-      <div class="hc-slide"><img src="/img/autori/irenebella/irenebella_02.jpg" alt="" loading="lazy" /></div>
-      <div class="hc-slide"><img src="/img/pony_02.jpg" alt="" loading="lazy" /></div>
-      <div class="hc-slide"><img src="/img/tagliatofuori_02.jpg" alt="" loading="lazy" /></div>
+  <!-- NOVITA': un prodotto in evidenza.
+       Per cambiarlo: link, immagini, numero, titolo e descrizione -->
+  <section class="novita-section">
+    <div class="products-header">
+      <span>Novità</span>
     </div>
-    <div class="hc-dots" aria-hidden="true"></div>
+
+    <div class="novita">
+      <a class="novita-media product-image-wrap" href="/prodotti/tagliato-fuori-2.html">
+        <img class="img-default" src="/img/Img%20nuove/tagliato_fuori_2_fronte.png" alt="Tagliato Fuori #2" />
+        <img class="img-hover" src="/img/Img%20nuove/tagliato_fuori_2_retro.png" alt="Tagliato Fuori #2" />
+        <span class="product-number">#024</span>
+      </a>
+      <div class="novita-text">
+        <h2 class="pp-title">Tagliato Fuori #2</h2>
+        <p class="pp-description">Prosegue la storia di Spillo, Pepe e Gina: Spillo arriva alla festa a casa di Gina, cosa accadrà dopo anni di silenzio tra di loro?</p>
+      </div>
+    </div>
+
+    <div class="products-footer">
+      <a href="/prodotti/tagliato-fuori-2.html" class="view-all">Vai al prodotto &rarr;</a>
+    </div>
   </section>
 
   <!-- TICKER MESSAGGIO (direzione opposta) -->
@@ -520,7 +532,6 @@
   <script src="/cart.js"></script>
   <script src="/search.js"></script>
   <script src="/wordmark.js"></script>
-  <script src="/home-carousel.js"></script>
   <script src="/home-banchetti.js"></script>
 
   <button id="back-to-top" class="back-to-top" aria-label="Torna in cima">
