@@ -117,6 +117,7 @@ HTML = {
  'Novità': 'New',
  'Vai al prodotto →': 'View product →',
  'Shiro si è perso': 'Shiro si è perso',
+ '130mm x 115mm': '130mm x 115mm',
  'Dai banchetti': 'From the markets',
  'Ultimo aggiornamento: 22/12/26': 'Last updated: 22 December 2026',
  '— statistiche di visita (pagine viste, provenienza, tipo di dispositivo), tramite i cookie _ga. Viene attivato solo se premi “Accetta”.': '— visit statistics (pages viewed, traffic source, device type), using the _ga cookies. It is only activated if you press “Accept”.',
